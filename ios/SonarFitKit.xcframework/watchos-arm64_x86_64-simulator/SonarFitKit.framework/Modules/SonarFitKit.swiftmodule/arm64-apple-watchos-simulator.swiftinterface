@@ -46,7 +46,7 @@ final public class SonarFit {
   public static func configureWatchSession(_ mode: SonarFitConnectivity::SonarFitWatchSessionMode)
   public static func hostWorkoutSession(_ session: HealthKit::HKWorkoutSession, didChangeTo toState: HealthKit::HKWorkoutSessionState, from fromState: HealthKit::HKWorkoutSessionState)
   public static func startRepDetection(exercise: SonarFitKit::WorkoutType, targetReps: Swift::Int, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)? = nil) throws -> SonarFitConnectivity::SonarFitRepDetection
-  public static func startRepDetection(exercise: SonarFitKit::WorkoutType, goal: SonarFitCore::RepGoal, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)? = nil, onRepEvent: ((SonarFitCore::SonarFitRepEvent) -> Swift::Void)? = nil, onSetEnded: ((SonarFitCore::SonarFitSetResult) -> Swift::Void)? = nil) throws -> SonarFitConnectivity::SonarFitRepDetection
+  public static func startRepDetection(exercise: SonarFitKit::WorkoutType, goal: SonarFitCore::RepGoal, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)? = nil, onRepEvent: ((SonarFitCore::SonarFitRepEvent) -> Swift::Void)? = nil, onSetEnded: ((SonarFitCore::SonarFitSetResult) -> Swift::Void)? = nil, onSetData: ((SonarFitCore::SonarFitSetData) -> Swift::Void)? = nil) throws -> SonarFitConnectivity::SonarFitRepDetection
   public static func startHeadlessWorkout() throws
   public static func endHeadlessWorkout(save: Swift::Bool = true) throws
   public static var supportedWatchExercises: [SonarFitKit::WorkoutType] {

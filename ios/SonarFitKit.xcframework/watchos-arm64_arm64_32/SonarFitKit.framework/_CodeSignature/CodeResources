@@ -10,51 +10,51 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		JRYjKe+gCHrzrKvCtxseJkzMieE=
+		HIENB7lNUpGQQg5Esi66H1Itb28=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
 		<data>
-		NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+		yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
-		NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+		yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftdoc</key>
 		<data>
-		NYvJzNNMFrYx5KYxoXNbYtD+caY=
+		1SHTcNipxoe7nXKeOC2GK24Pzzc=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftinterface</key>
 		<data>
-		NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+		yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftmodule</key>
 		<data>
-		JXklKqsIOW9r9izKPhkmUTIkA5w=
+		R5Y2j8+m/k5a49gVuK5fyXUC8ZE=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		JRYjKe+gCHrzrKvCtxseJkzMieE=
+		HIENB7lNUpGQQg5Esi66H1Itb28=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
 		<data>
-		D4E+OluwB8jCyea3whB9R0xjrw8=
+		Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
-		D4E+OluwB8jCyea3whB9R0xjrw8=
+		Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftdoc</key>
 		<data>
-		2wh+P2M0qDyVGKYLpsR8UE37zuM=
+		HW3l/qBYHRm7qhMnj0ujN1puZZE=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftinterface</key>
 		<data>
-		D4E+OluwB8jCyea3whB9R0xjrw8=
+		Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftmodule</key>
 		<data>
-		OaAYPEl1H8vuklGuNjEUxWXlGlY=
+		PpULf3VdeaZhGeJizDkALVnghdQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,132 +63,132 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			JRYjKe+gCHrzrKvCtxseJkzMieE=
+			HIENB7lNUpGQQg5Esi66H1Itb28=
 			</data>
 			<key>hash2</key>
 			<data>
-			Rh2cVqLlQtcOCfZav+cupkbjZ4GkrH5Fs5ZcQujmSbk=
+			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+			yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 			</data>
 			<key>hash2</key>
 			<data>
-			J64laClzdiSzydgk6DkTYIJIWPE1DoBsXVLsf9y63X0=
+			ge9gJ0VCjp37EGLZYsWOSsY1R6P4WJ8ddtHwwBsvqdo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+			yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 			</data>
 			<key>hash2</key>
 			<data>
-			J64laClzdiSzydgk6DkTYIJIWPE1DoBsXVLsf9y63X0=
+			ge9gJ0VCjp37EGLZYsWOSsY1R6P4WJ8ddtHwwBsvqdo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NYvJzNNMFrYx5KYxoXNbYtD+caY=
+			1SHTcNipxoe7nXKeOC2GK24Pzzc=
 			</data>
 			<key>hash2</key>
 			<data>
-			xKimU8NO3d+egx8vpISbCDQvgU/YDDJCv/JlO2kAx6Q=
+			jAQ2Rx+PhfqLE9yRVtNxHhYfppMFOm07IEUeZV4hA+w=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			NJBk2T+5Bi+YJGpAiDhSbGtMEAY=
+			yJ3CeoeMNPsOL6aQDZV4wUMHKyA=
 			</data>
 			<key>hash2</key>
 			<data>
-			J64laClzdiSzydgk6DkTYIJIWPE1DoBsXVLsf9y63X0=
+			ge9gJ0VCjp37EGLZYsWOSsY1R6P4WJ8ddtHwwBsvqdo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JXklKqsIOW9r9izKPhkmUTIkA5w=
+			R5Y2j8+m/k5a49gVuK5fyXUC8ZE=
 			</data>
 			<key>hash2</key>
 			<data>
-			7tKXw2RD9N3Jc+ZADIlKXhn96RRS7C2l9HwvoDdA+2E=
+			x3uq792L065i2ec/ouAQ5Fn3oNevEDuocUvhMHCIiIc=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JRYjKe+gCHrzrKvCtxseJkzMieE=
+			HIENB7lNUpGQQg5Esi66H1Itb28=
 			</data>
 			<key>hash2</key>
 			<data>
-			Rh2cVqLlQtcOCfZav+cupkbjZ4GkrH5Fs5ZcQujmSbk=
+			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			D4E+OluwB8jCyea3whB9R0xjrw8=
+			Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 			</data>
 			<key>hash2</key>
 			<data>
-			3284x90JbfyMl/2+mlj6y3fTS7Rxhu1jl8/RoZYtWtA=
+			UTEasWyLjN5R0JvKxFdZbWVt2y8UiuifDj6pOpbqtdk=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			D4E+OluwB8jCyea3whB9R0xjrw8=
+			Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 			</data>
 			<key>hash2</key>
 			<data>
-			3284x90JbfyMl/2+mlj6y3fTS7Rxhu1jl8/RoZYtWtA=
+			UTEasWyLjN5R0JvKxFdZbWVt2y8UiuifDj6pOpbqtdk=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			2wh+P2M0qDyVGKYLpsR8UE37zuM=
+			HW3l/qBYHRm7qhMnj0ujN1puZZE=
 			</data>
 			<key>hash2</key>
 			<data>
-			ismVI1vYmJXkvXCl6RUFYsQqLevDYD4jWUtmd7Kt1R4=
+			Kvg0AR66skBSAnppndpJKFeaU3aymiTeVLCGEpoUoNM=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			D4E+OluwB8jCyea3whB9R0xjrw8=
+			Yv2kVPmj0tFV/RdvKtI96kMvLUU=
 			</data>
 			<key>hash2</key>
 			<data>
-			3284x90JbfyMl/2+mlj6y3fTS7Rxhu1jl8/RoZYtWtA=
+			UTEasWyLjN5R0JvKxFdZbWVt2y8UiuifDj6pOpbqtdk=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			OaAYPEl1H8vuklGuNjEUxWXlGlY=
+			PpULf3VdeaZhGeJizDkALVnghdQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			lr7NjKYYN9lsspFu27lcDgEQBwo94NJHCukYbmug84g=
+			74s6eBdQmmXd0sDGEHyRN+cokFTsFKeYS9afSWwx2J8=
 			</data>
 		</dict>
 	</dict>

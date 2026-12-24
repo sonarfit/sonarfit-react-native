@@ -1161,6 +1161,59 @@
           },
           {
             "kind": "Function",
+            "name": "setWatchSetFinalCountHandler",
+            "printedName": "setWatchSetFinalCountHandler(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Int, Swift.Int) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(Swift.Int, Swift.Int)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20SonarFitConnectivity05PhoneC7ManagerC28setWatchSetFinalCountHandleryyySi_SitcF",
+            "mangledName": "$s20SonarFitConnectivity05PhoneC7ManagerC28setWatchSetFinalCountHandleryyySi_SitcF",
+            "moduleName": "SonarFitConnectivity",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setWatchEndSetEarlyHandler",
             "printedName": "setWatchEndSetEarlyHandler(_:)",
             "children": [
@@ -1665,6 +1718,75 @@
             "declKind": "Func",
             "usr": "s:20SonarFitConnectivity05PhoneC7ManagerC23setHeadlessEventHandleryyy0aB4Core0abgH0OcSgF",
             "mangledName": "$s20SonarFitConnectivity05PhoneC7ManagerC23setHeadlessEventHandleryyy0aB4Core0abgH0OcSgF",
+            "moduleName": "SonarFitConnectivity",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setRepDataHandler",
+            "printedName": "setRepDataHandler(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((SonarFitCore.SonarFitSetData, [SonarFitCore.SonarFitExerciseData]) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(SonarFitCore.SonarFitSetData, [SonarFitCore.SonarFitExerciseData]) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(SonarFitCore.SonarFitSetData, [SonarFitCore.SonarFitExerciseData])",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "SonarFitSetData",
+                            "printedName": "SonarFitCore.SonarFitSetData",
+                            "usr": "s:12SonarFitCore0aB7SetDataV"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[SonarFitCore.SonarFitExerciseData]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SonarFitExerciseData",
+                                "printedName": "SonarFitCore.SonarFitExerciseData",
+                                "usr": "s:12SonarFitCore0aB12ExerciseDataV"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20SonarFitConnectivity05PhoneC7ManagerC17setRepDataHandleryyy0aB4Core0ab3SetH0V_SayAE0ab8ExerciseH0VGtcSgF",
+            "mangledName": "$s20SonarFitConnectivity05PhoneC7ManagerC17setRepDataHandleryyy0aB4Core0ab3SetH0V_SayAE0ab8ExerciseH0VGtcSgF",
             "moduleName": "SonarFitConnectivity",
             "declAttributes": [
               "Final",
@@ -5110,70 +5232,77 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 6742,
+      "offset": 6942,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 7404,
+      "offset": 7604,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "FloatLiteral",
-      "offset": 8949,
+      "offset": 9149,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 9218,
+      "offset": 9418,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 9270,
+      "offset": 9470,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 9528,
+      "offset": 9728,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 15238,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "Array",
-      "offset": 38335,
+      "offset": 39324,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 38558,
+      "offset": 39547,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 51622,
+      "offset": 53590,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/PhoneConnectivityManager.swift",
       "kind": "StringLiteral",
-      "offset": 91949,
+      "offset": 96136,
       "length": 41,
       "value": "\"com.sonarfit.watchSessionStateDidChange\""
     },

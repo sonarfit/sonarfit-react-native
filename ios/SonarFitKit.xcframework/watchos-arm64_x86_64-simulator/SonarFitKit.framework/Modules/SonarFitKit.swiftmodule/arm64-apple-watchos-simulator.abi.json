@@ -255,7 +255,7 @@
           {
             "kind": "Function",
             "name": "startRepDetection",
-            "printedName": "startRepDetection(exercise:goal:onRep:onTargetReached:onRepEvent:onSetEnded:)",
+            "printedName": "startRepDetection(exercise:goal:onRep:onTargetReached:onRepEvent:onSetEnded:onSetData:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -372,11 +372,38 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((SonarFitCore.SonarFitSetData) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(SonarFitCore.SonarFitSetData) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SonarFitSetData",
+                        "printedName": "SonarFitCore.SonarFitSetData",
+                        "usr": "s:12SonarFitCore0aB7SetDataV"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:11SonarFitKit0aB0C17startRepDetection8exercise4goal02onE00I13TargetReached0iE5Event0I8SetEnded0aB12Connectivity0abeF0C0aB4Core11WorkoutTypeO_AN0E4GoalOySicyycSgyAN0abeL0VcSgyAN0abM6ResultVcSgtKFZ",
-            "mangledName": "$s11SonarFitKit0aB0C17startRepDetection8exercise4goal02onE00I13TargetReached0iE5Event0I8SetEnded0aB12Connectivity0abeF0C0aB4Core11WorkoutTypeO_AN0E4GoalOySicyycSgyAN0abeL0VcSgyAN0abM6ResultVcSgtKFZ",
+            "usr": "s:11SonarFitKit0aB0C17startRepDetection8exercise4goal02onE00I13TargetReached0iE5Event0I8SetEnded0iM4Data0aB12Connectivity0abeF0C0aB4Core11WorkoutTypeO_AO0E4GoalOySicyycSgyAO0abeL0VcSgyAO0abM6ResultVcSgyAO0abmO0VcSgtKFZ",
+            "mangledName": "$s11SonarFitKit0aB0C17startRepDetection8exercise4goal02onE00I13TargetReached0iE5Event0I8SetEnded0iM4Data0aB12Connectivity0abeF0C0aB4Core11WorkoutTypeO_AO0E4GoalOySicyycSgyAO0abeL0VcSgyAO0abM6ResultVcSgyAO0abmO0VcSgtKFZ",
             "moduleName": "SonarFitKit",
             "static": true,
             "declAttributes": [
@@ -1156,7 +1183,7 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitKit\/SonarFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 11686,
+      "offset": 12621,
       "length": 4,
       "value": "true"
     },
@@ -1165,21 +1192,21 @@
       "kind": "StringLiteral",
       "offset": 86,
       "length": 7,
-      "value": "\"2.9.0\""
+      "value": "\"3.0.0\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitKit\/Version.swift",
       "kind": "IntegerLiteral",
       "offset": 124,
       "length": 1,
-      "value": "2"
+      "value": "3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitKit\/Version.swift",
       "kind": "IntegerLiteral",
       "offset": 156,
       "length": 1,
-      "value": "9"
+      "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitKit\/Version.swift",

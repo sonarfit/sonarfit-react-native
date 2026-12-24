@@ -10,51 +10,51 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		iF2cZB38dwvEaSPX/FIZL8ECso0=
+		PhHu9nGi3xLyMVxKKLhMdKIzsjA=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		YJtHMN2NGHm5EefaKTwTjHzI3f0=
+		Uq155CE1zV6Ta1sVrow3So1r/Ew=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		YJtHMN2NGHm5EefaKTwTjHzI3f0=
+		Uq155CE1zV6Ta1sVrow3So1r/Ew=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LDrPAktWvOh/fsLsl7GCc63ZTU4=
+		ItSuQ7fM0UCXdf8JRaZoKAkkorE=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		YJtHMN2NGHm5EefaKTwTjHzI3f0=
+		Uq155CE1zV6Ta1sVrow3So1r/Ew=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WapVjau4rFZO5ymCEFoPEGTPdU4=
+		1EKJb4OV0bV1Dk886EhRYzCOucE=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		iF2cZB38dwvEaSPX/FIZL8ECso0=
+		PhHu9nGi3xLyMVxKKLhMdKIzsjA=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		CZ+pU9BeeTEUWhZ1PN3UEBXmx/w=
+		BSN4R1PiKCYOAZEaAMDPbFKD7QU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		CZ+pU9BeeTEUWhZ1PN3UEBXmx/w=
+		BSN4R1PiKCYOAZEaAMDPbFKD7QU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ukorJ+LapRibWsdJ7kcHOiw1ppg=
+		wGY4WeMwTOBksfaadfPoDR2BffI=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		CZ+pU9BeeTEUWhZ1PN3UEBXmx/w=
+		BSN4R1PiKCYOAZEaAMDPbFKD7QU=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		EeGo0/SbZNasFkWelndJb5Pl7i4=
+		kpYNrqMQynwr0lUUfL2EOzI61UE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,84 +63,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0BGhDz/2ZdT/NJAuRc0/pGKN5hHtr5FRpW++Xqb34ec=
+			Fu7Zfbd6tonPGX6uakij/eLVrBeYB0YqD3JI8pdxpw4=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dp7fthXSqVA7I47ikQGJphlcjNjXpkFjdmRya56h45o=
+			35SN3uEpOerXDkYbAzhlFpcziELI2oUDiIDLVf/cl4Q=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dp7fthXSqVA7I47ikQGJphlcjNjXpkFjdmRya56h45o=
+			35SN3uEpOerXDkYbAzhlFpcziELI2oUDiIDLVf/cl4Q=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/i4nYmzPT12rLLCHwWQdTrlZtKrUFhytbgWdnvY6CEg=
+			G4+BfBy1qbATiSOjK8VEXqZZL2OYR14VESHr/NyXhx4=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dp7fthXSqVA7I47ikQGJphlcjNjXpkFjdmRya56h45o=
+			35SN3uEpOerXDkYbAzhlFpcziELI2oUDiIDLVf/cl4Q=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			onAt1zRmFTMc+yrFbRe0YlTAXGJ9lak7sKf02JlYhJk=
+			Rub0R7+H8WKwJxlSaKv3+EsQmf75q7a/H8XCvugeuTo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0BGhDz/2ZdT/NJAuRc0/pGKN5hHtr5FRpW++Xqb34ec=
+			Fu7Zfbd6tonPGX6uakij/eLVrBeYB0YqD3JI8pdxpw4=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KnhBBnKE9z4H2BD8mtCJoltDA6TEr+4y6eWwAbd+VNk=
+			l7A94bpSixXtifgf8kC0Ad2jKlpapdrNbbrlaa54NbE=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KnhBBnKE9z4H2BD8mtCJoltDA6TEr+4y6eWwAbd+VNk=
+			l7A94bpSixXtifgf8kC0Ad2jKlpapdrNbbrlaa54NbE=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dM1pfwraWAiEvEyNDuNizMrhbZoZgEUJJebTj4SLsEY=
+			wPCZOqV6XWTNfUoPxyL1VtY9xFV6R/mBgbNKpE4eWzw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KnhBBnKE9z4H2BD8mtCJoltDA6TEr+4y6eWwAbd+VNk=
+			l7A94bpSixXtifgf8kC0Ad2jKlpapdrNbbrlaa54NbE=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J3dodsoVIduI1wHNMUObWYT968chwyx6A0Y149BffPk=
+			bfjWp2fMai/ed6h7TTR8Xo9CbsnJHvgyG0249JvxzNw=
 			</data>
 		</dict>
 	</dict>

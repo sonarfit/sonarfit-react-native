@@ -684,7 +684,7 @@
           {
             "kind": "Function",
             "name": "start",
-            "printedName": "start(exercise:goal:onRep:onTargetReached:onRepEvent:onSetEnded:)",
+            "printedName": "start(exercise:goal:onRep:onTargetReached:onRepEvent:onSetEnded:onSetData:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -800,11 +800,38 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((SonarFitCore.SonarFitSetData) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(SonarFitCore.SonarFitSetData) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SonarFitSetData",
+                        "printedName": "SonarFitCore.SonarFitSetData",
+                        "usr": "s:12SonarFitCore0aB7SetDataV"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:20SonarFitConnectivity30HeadlessRepDetectionControllerC5start8exercise4goal02onE00K13TargetReached0kE5Event0K8SetEndedAA0abeF0C0aB4Core11WorkoutTypeO_AM0E4GoalOySicyycSgyAM0abeN0VcSgyAM0abO6ResultVcSgtKF",
-            "mangledName": "$s20SonarFitConnectivity30HeadlessRepDetectionControllerC5start8exercise4goal02onE00K13TargetReached0kE5Event0K8SetEndedAA0abeF0C0aB4Core11WorkoutTypeO_AM0E4GoalOySicyycSgyAM0abeN0VcSgyAM0abO6ResultVcSgtKF",
+            "usr": "s:20SonarFitConnectivity30HeadlessRepDetectionControllerC5start8exercise4goal02onE00K13TargetReached0kE5Event0K8SetEnded0kO4DataAA0abeF0C0aB4Core11WorkoutTypeO_AN0E4GoalOySicyycSgyAN0abeN0VcSgyAN0abO6ResultVcSgyAN0aboQ0VcSgtKF",
+            "mangledName": "$s20SonarFitConnectivity30HeadlessRepDetectionControllerC5start8exercise4goal02onE00K13TargetReached0kE5Event0K8SetEnded0kO4DataAA0abeF0C0aB4Core11WorkoutTypeO_AN0E4GoalOySicyycSgyAN0abeN0VcSgyAN0abO6ResultVcSgyAN0aboQ0VcSgtKF",
             "moduleName": "SonarFitConnectivity",
             "declAttributes": [
               "Final",
@@ -2268,8 +2295,7 @@
             "moduleName": "SonarFitConnectivity",
             "declAttributes": [
               "Final",
-              "AccessControl",
-              "RawDocComment"
+              "AccessControl"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -2407,6 +2433,54 @@
             "declKind": "Func",
             "usr": "s:20SonarFitConnectivity05WatchC7ManagerC12sendEnvelopeyySDySSypGYaF",
             "mangledName": "$s20SonarFitConnectivity05WatchC7ManagerC12sendEnvelopeyySDySSypGYaF",
+            "moduleName": "SonarFitConnectivity",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sendHeadlessStreamEvent",
+            "printedName": "sendHeadlessStreamEvent(eventType:inputPayload:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20SonarFitConnectivity05WatchC7ManagerC23sendHeadlessStreamEvent9eventType12inputPayloadySS_SDySSypGtF",
+            "mangledName": "$s20SonarFitConnectivity05WatchC7ManagerC23sendHeadlessStreamEvent9eventType12inputPayloadySS_SDySSypGtF",
             "moduleName": "SonarFitConnectivity",
             "declAttributes": [
               "Final",
@@ -8747,280 +8821,413 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1260,
+      "offset": 1321,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1357,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4550,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "Dictionary",
+      "offset": 6418,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "Dictionary",
+      "offset": 6454,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6574,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6738,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "Dictionary",
-      "offset": 3885,
+      "offset": 7271,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7295,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7385,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "Dictionary",
+      "offset": 7430,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "Array",
+      "offset": 7466,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4005,
+      "offset": 7496,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4169,
+      "offset": 7528,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 4675,
+      "offset": 8034,
       "length": 34,
       "value": "\"com.sonarfit.HeadlessMotionQueue\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4750,
+      "offset": 8109,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5239,
+      "offset": 8598,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5271,
+      "offset": 8630,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "FloatLiteral",
+      "offset": 9779,
+      "length": 3,
+      "value": "2.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9906,
+      "length": 2,
+      "value": "13"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 10042,
+      "length": 30,
+      "value": "\"com.sonarfit.HeadlessRepData\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13164,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23073,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 21589,
+      "offset": 35161,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "Array",
-      "offset": 22926,
+      "offset": 37148,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23555,
+      "offset": 37777,
       "length": 142,
       "value": "\"HEADLESS: set \""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23588,
+      "offset": 37810,
       "length": 1,
       "value": "\" \""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23603,
+      "offset": 37825,
       "length": 28,
       "value": "\"ended (\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23629,
+      "offset": 37851,
       "length": 1,
       "value": "\")\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23634,
+      "offset": 37856,
       "length": 9,
       "value": "\"stopped\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23644,
+      "offset": 37866,
       "length": 4,
       "value": "\" — live=\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23661,
+      "offset": 37883,
       "length": 5,
       "value": "\" final=\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23676,
+      "offset": 37898,
       "length": 1,
       "value": "\" (\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 23694,
+      "offset": 37916,
       "length": 1,
       "value": "\"s)\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 25336,
-      "length": 95,
-      "value": "\"HEADLESS: raw data collection is off for this licence — set \""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 25417,
-      "length": 3,
-      "value": "\" not recorded\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 25755,
-      "length": 61,
-      "value": "\"HEADLESS: recorder snapshot empty for set \""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 25804,
-      "length": 2,
-      "value": "\" — no CSV\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26041,
-      "length": 62,
-      "value": "\"watch_headless_set_\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26067,
-      "length": 1,
-      "value": "\"_\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "IntegerLiteral",
-      "offset": 26095,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26098,
-      "length": 1,
-      "value": "\".csv\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 26157,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26218,
-      "length": 56,
-      "value": "\"HEADLESS: failed to write CSV for set \""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26263,
-      "length": 1,
-      "value": "\": \""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26273,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26497,
-      "length": 10,
-      "value": "\"setIndex\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26530,
-      "length": 6,
-      "value": "\"reps\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26561,
-      "length": 14,
-      "value": "\"liveRepCount\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26599,
-      "length": 9,
-      "value": "\"samples\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 26614,
+      "offset": 38973,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
-      "kind": "StringLiteral",
-      "offset": 26638,
-      "length": 4,
-      "value": "\"\n\""
+      "kind": "IntegerLiteral",
+      "offset": 38978,
+      "length": 1,
+      "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "IntegerLiteral",
-      "offset": 26652,
+      "offset": 39342,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 39369,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "StringLiteral",
-      "offset": 26672,
+      "offset": 40770,
+      "length": 95,
+      "value": "\"HEADLESS: raw data collection is off for this licence — set \""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 40851,
+      "length": 3,
+      "value": "\" not recorded\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41189,
+      "length": 61,
+      "value": "\"HEADLESS: recorder snapshot empty for set \""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41238,
+      "length": 2,
+      "value": "\" — no CSV\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41475,
+      "length": 62,
+      "value": "\"watch_headless_set_\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41501,
+      "length": 1,
+      "value": "\"_\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41529,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41532,
+      "length": 1,
+      "value": "\".csv\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 41591,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41652,
+      "length": 56,
+      "value": "\"HEADLESS: failed to write CSV for set \""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41697,
+      "length": 1,
+      "value": "\": \""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41707,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41931,
+      "length": 10,
+      "value": "\"setIndex\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41964,
+      "length": 6,
+      "value": "\"reps\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 41995,
+      "length": 14,
+      "value": "\"liveRepCount\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 42033,
+      "length": 9,
+      "value": "\"samples\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42048,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 42072,
+      "length": 4,
+      "value": "\"\n\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42086,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
+      "kind": "StringLiteral",
+      "offset": 42106,
       "length": 13,
       "value": "\"restVerdict\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/HeadlessRepDetectionController.swift",
       "kind": "BooleanLiteral",
-      "offset": 26798,
+      "offset": 42232,
       "length": 4,
       "value": "true"
     },
@@ -9215,87 +9422,213 @@
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Dictionary",
+      "offset": 2639,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2563,
+      "offset": 3541,
+      "length": 14,
+      "value": "12000000000"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3606,
+      "length": 11,
+      "value": "500000000"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3672,
+      "length": 13,
+      "value": "4000000000"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4291,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2683,
+      "offset": 4411,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2732,
+      "offset": 4460,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2780,
+      "offset": 4508,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2838,
+      "offset": 4566,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2972,
+      "offset": 4700,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 17442,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 20158,
-      "length": 5,
-      "value": "false"
+      "kind": "IntegerLiteral",
+      "offset": 15469,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "Dictionary",
-      "offset": 36906,
+      "offset": 15580,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Dictionary",
+      "offset": 15636,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Dictionary",
+      "offset": 15835,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "Array",
-      "offset": 37765,
+      "offset": 15879,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "StringLiteral",
+      "offset": 15934,
+      "length": 27,
+      "value": "\"com.sonarfit.WatchRepData\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24902,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 30121,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Dictionary",
+      "offset": 43267,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Dictionary",
+      "offset": 49821,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
+      "kind": "Array",
+      "offset": 50680,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "Dictionary",
-      "offset": 42250,
+      "offset": 55165,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchConnectivityManager.swift",
       "kind": "StringLiteral",
-      "offset": 49496,
+      "offset": 62466,
       "length": 31,
       "value": "\"com.sonarfit.workoutRequested\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3285,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4569,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4600,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4604,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4609,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4698,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchMotionSampleMapper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4729,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
@@ -9404,29 +9737,43 @@
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13528,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
       "kind": "FloatLiteral",
-      "offset": 28440,
+      "offset": 28646,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 47131,
+      "offset": 29985,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 48254,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
       "kind": "Dictionary",
-      "offset": 54489,
+      "offset": 55612,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitConnectivity\/WatchWorkoutSessionManager.swift",
       "kind": "Dictionary",
-      "offset": 86873,
+      "offset": 88792,
       "length": 3,
       "value": "[]"
     }

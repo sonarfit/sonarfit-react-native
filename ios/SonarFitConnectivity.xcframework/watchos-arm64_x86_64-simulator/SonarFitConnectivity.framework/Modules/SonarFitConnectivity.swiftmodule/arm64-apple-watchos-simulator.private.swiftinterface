@@ -42,7 +42,7 @@ import _SwiftConcurrencyShims
   final public func startOwnedWorkout() throws
   final public func endOwnedWorkout(save: Swift::Bool) throws
   final public func start(exercise: SonarFitCore::WorkoutType, targetReps: Swift::Int, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)?) throws -> SonarFitConnectivity::SonarFitRepDetection
-  final public func start(exercise: SonarFitCore::WorkoutType, goal: SonarFitCore::RepGoal, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)?, onRepEvent: ((SonarFitCore::SonarFitRepEvent) -> Swift::Void)? = nil, onSetEnded: ((SonarFitCore::SonarFitSetResult) -> Swift::Void)? = nil) throws -> SonarFitConnectivity::SonarFitRepDetection
+  final public func start(exercise: SonarFitCore::WorkoutType, goal: SonarFitCore::RepGoal, onRep: @escaping (Swift::Int) -> Swift::Void, onTargetReached: (() -> Swift::Void)?, onRepEvent: ((SonarFitCore::SonarFitRepEvent) -> Swift::Void)? = nil, onSetEnded: ((SonarFitCore::SonarFitSetResult) -> Swift::Void)? = nil, onSetData: ((SonarFitCore::SonarFitSetData) -> Swift::Void)? = nil) throws -> SonarFitConnectivity::SonarFitRepDetection
   @objc deinit
 }
 public enum ConnectivityInfo {
@@ -117,6 +117,7 @@ public enum ConnectivityInfo {
   final public func endSetAndTransferCSV(setEndedEarly: Swift::Bool = false)
   final public func swapDetectorWorkoutType(_ newType: Swift::String)
   final public func sendEnvelope(_ message: [Swift::String : Any]) async
+  final public func sendHeadlessStreamEvent(eventType: Swift::String, inputPayload: [Swift::String : Any] = [:])
   final public func sendMessage(_ message: SonarFitConnectivity::WatchMessage)
   final public func sendSimpleEvent(eventType: Swift::String, inputPayload: [Swift::String : Any] = [:])
   public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher

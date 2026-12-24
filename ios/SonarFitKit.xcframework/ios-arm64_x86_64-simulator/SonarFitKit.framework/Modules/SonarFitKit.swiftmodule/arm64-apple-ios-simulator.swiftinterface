@@ -48,6 +48,8 @@ final public class SonarFit {
   public static func launchWatchApp(config: SonarFitKit::WorkoutConfig) async throws
   @available(iOS 17.0, *)
   public static func observeHeadlessDetection(_ handler: ((SonarFitCore::SonarFitHeadlessEvent) -> Swift::Void)?)
+  @available(iOS 17.0, *)
+  public static func observeRepData(_ handler: ((SonarFitCore::SonarFitSetData, [SonarFitCore::SonarFitExerciseData]) -> Swift::Void)?)
   @available(iOS 17.0, watchOS 10.0, macOS 10.15, *)
   @_Concurrency::MainActor public static func createWorkout(config: SonarFitKit::WorkoutConfig) throws -> SonarFitKit::SonarFitWorkout
   public static func createEngine(config: SonarFitKit::WorkoutConfig, delegate: any SonarFitCore::WorkoutEngineDelegate) throws -> SonarFitKit::WorkoutEngine

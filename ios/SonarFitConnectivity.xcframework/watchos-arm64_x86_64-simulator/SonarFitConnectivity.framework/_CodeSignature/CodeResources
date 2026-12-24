@@ -10,51 +10,51 @@
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		ArFuwjlNQHf9eBpAIzsxk4/Y3yI=
+		ezegxoMIbxKTkheO9cV6u5TWHm4=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
-		Slch/uf1Y0GrOfVdqja8VYddI0s=
+		OF80gHnjv0ea2xDX/t6d4crERHc=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		Slch/uf1Y0GrOfVdqja8VYddI0s=
+		OF80gHnjv0ea2xDX/t6d4crERHc=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		hBcNOUYFryOLW56FZ94pZOUn7h0=
+		3gIcHs/BmJzBJ6BMFlivm14maes=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		Slch/uf1Y0GrOfVdqja8VYddI0s=
+		OF80gHnjv0ea2xDX/t6d4crERHc=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		tcvFs7o2DXYtEPlWFMbN06lKchc=
+		J1voq9/uqUI3S7cZ5LOvX8svGc0=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		ArFuwjlNQHf9eBpAIzsxk4/Y3yI=
+		ezegxoMIbxKTkheO9cV6u5TWHm4=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
-		5SqscUKiva4pFDVbxsAXyC9A40Q=
+		8+WMdWkgWWkSpmwlZixKAQmnkQU=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		5SqscUKiva4pFDVbxsAXyC9A40Q=
+		8+WMdWkgWWkSpmwlZixKAQmnkQU=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		ya+BTiEWTF/caawxZRDVL2zY+Rk=
+		NVKlt7yAwoiAm13edIn8Ty6oESo=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		5SqscUKiva4pFDVbxsAXyC9A40Q=
+		8+WMdWkgWWkSpmwlZixKAQmnkQU=
 		</data>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		qHaiSM+BIFL/nJS9KGiV8+bHMpU=
+		z00vM3BoOeQgKYCd1u7l40+boFU=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,84 +63,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QOrP803xXtwDp+VOrKcWUJUZi7vZ7f6SWKK4nj0D7mI=
+			qThDNBI7WG+gr877CAO3LzTdYajqedvYbPXDuRx+oyU=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vEHIuyZP6VKTEb8jxSAk+ZM5Ep4NpJimqBVvuj2edCU=
+			PBltgltXQqVjK7YZ4Uoazj9SLwVQFpAGxvDYNj2tqDw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vEHIuyZP6VKTEb8jxSAk+ZM5Ep4NpJimqBVvuj2edCU=
+			PBltgltXQqVjK7YZ4Uoazj9SLwVQFpAGxvDYNj2tqDw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5UpIikuNLDcAaZD1GrwGcZ5ZudmU/N4MzuXFr08twnE=
+			aW+UTKIH8JDrZVTe5PCFcz1lUCFuQfPoO5TqAOsOtGE=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vEHIuyZP6VKTEb8jxSAk+ZM5Ep4NpJimqBVvuj2edCU=
+			PBltgltXQqVjK7YZ4Uoazj9SLwVQFpAGxvDYNj2tqDw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			71qo9WfAG5ZKq1hGWdRx2yGBDcRaAQmzd54u2hz7MeI=
+			oq6ZlogjVm53lu9aZTIuHHgJmoDBPx83nY8lDoBn5bQ=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QOrP803xXtwDp+VOrKcWUJUZi7vZ7f6SWKK4nj0D7mI=
+			qThDNBI7WG+gr877CAO3LzTdYajqedvYbPXDuRx+oyU=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YnHTVI1E4pqU8tIreCZ31CUqZCXMbPIJvgxVZbbS0ug=
+			NMjrPWIeoVQAqDO2X+NSzxwERGvNIWbJZqNuapEqA64=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YnHTVI1E4pqU8tIreCZ31CUqZCXMbPIJvgxVZbbS0ug=
+			NMjrPWIeoVQAqDO2X+NSzxwERGvNIWbJZqNuapEqA64=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fk8Jmx4uoTuwcQPqj11HyT4Prih6cHOzAytMywnCmZs=
+			5qOi1AD/NIl9lG9rv7A+DumX0cqKprDrWu4l3LQUbE8=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YnHTVI1E4pqU8tIreCZ31CUqZCXMbPIJvgxVZbbS0ug=
+			NMjrPWIeoVQAqDO2X+NSzxwERGvNIWbJZqNuapEqA64=
 			</data>
 		</dict>
 		<key>Modules/SonarFitConnectivity.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wzHeEXjY8zdgLKkuZY1bneCe8M7QdyEqkniMXxBUCEA=
+			Dj0NcTbp+2wzHy1U9xuMt5lqLl4eoYG3d8vUbvhRbcg=
 			</data>
 		</dict>
 	</dict>

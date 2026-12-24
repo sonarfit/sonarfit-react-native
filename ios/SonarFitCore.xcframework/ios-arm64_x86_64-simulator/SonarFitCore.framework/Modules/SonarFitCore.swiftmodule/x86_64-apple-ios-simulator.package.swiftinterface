@@ -100,6 +100,9 @@ final public class RawSetRecorder {
     get
   }
   final public func samplesSnapshot() -> [SonarFitCore::RawSetRecorder.SonarFitCore::Sample]
+  final public var sampleCount: Swift::Int {
+    get
+  }
   final public func appendWatchSample(timestamp: Foundation::TimeInterval, accel: (Swift::Double, Swift::Double, Swift::Double), rot: (Swift::Double, Swift::Double, Swift::Double), gravity: (Swift::Double, Swift::Double, Swift::Double), attitude: (pitch: Swift::Double, roll: Swift::Double, yaw: Swift::Double), quaternion: (w: Swift::Double, x: Swift::Double, y: Swift::Double, z: Swift::Double), magnetic: (x: Swift::Double, y: Swift::Double, z: Swift::Double, accuracy: Swift::Int), heading: Swift::Double)
   final public func snapshotAndReset() -> Swift::String?
   @objc deinit
@@ -180,6 +183,7 @@ final public class WorkoutEngine {
   final public func extendRestDuration(by seconds: Swift::Int)
   final public func syncRestTimerFromWatch(startTimestamp: Foundation::TimeInterval, duration: Foundation::TimeInterval)
   final public func handleWatchRepCount(_ count: Swift::Int)
+  final public func handleWatchSetFinalCount(setNumber: Swift::Int, reps: Swift::Int)
   final public func handleWatchRepCountReset(_ newCount: Swift::Int)
   final public func handleManualIncrement()
   final public func handleManualDecrement()
@@ -236,6 +240,12 @@ final package class LiveSet : SonarFitCore::WatchRepDetector {
   final package var repCount: Swift::Int {
     get
   }
+  final package var exerciseKey: Swift::String {
+    get
+  }
+  final package var repRecordsSampleOffset: Swift::Int {
+    get
+  }
   @discardableResult
   final package func flush() -> Swift::Int
   final package func processSample(accelX: Swift::Double, accelY: Swift::Double, accelZ: Swift::Double, rotX: Swift::Double, rotY: Swift::Double, rotZ: Swift::Double, gravX: Swift::Double, gravY: Swift::Double, gravZ: Swift::Double, pitch: Swift::Double = 0, roll: Swift::Double = 0, yaw: Swift::Double = 0, quatW: Swift::Double? = nil, quatX: Swift::Double? = nil, quatY: Swift::Double? = nil, quatZ: Swift::Double? = nil)
@@ -253,6 +263,9 @@ public enum RepGoal : Swift::Equatable, Swift::Codable {
   case none
   public static func fromHint(_ expectedReps: Swift::Int?) -> SonarFitCore::RepGoal
   public var cap: Swift::Int? {
+    get
+  }
+  public var declaredHi: Swift::Int? {
     get
   }
   public var rescueTarget: Swift::Int? {
@@ -277,10 +290,48 @@ package struct SetModelFeatures : Swift::Sendable {
 }
 package struct SetModel : Swift::Sendable {
 }
+package struct SquatSetReference : Swift::Sendable {
+  package let exercise: Swift::String
+}
+extension SonarFitCore::WatchRepDetector {
+  package var squatReference: SonarFitCore::SquatSetReference? {
+    get
+  }
+}
+final package class StreamingSquatDeadliftDetector : SonarFitCore::WatchRepDetector {
+  final public var displayCount: Swift::Int {
+    get
+  }
+  final public var repCount: Swift::Int {
+    get
+  }
+  final public var onRepDetected: ((Swift::Int) -> Swift::Void)?
+  final public var exerciseKey: Swift::String {
+    get
+  }
+  final package var repRecordsSampleOffset: Swift::Int {
+    get
+  }
+  final package var reference: SonarFitCore::SquatSetReference? {
+    get
+  }
+  final public func processSample(accelX: Swift::Double, accelY: Swift::Double, accelZ: Swift::Double, rotX: Swift::Double, rotY: Swift::Double, rotZ: Swift::Double, gravX: Swift::Double, gravY: Swift::Double, gravZ: Swift::Double, pitch: Swift::Double = 0, roll: Swift::Double = 0, yaw: Swift::Double = 0, quatW: Swift::Double? = nil, quatX: Swift::Double? = nil, quatY: Swift::Double? = nil, quatZ: Swift::Double? = nil)
+  @discardableResult
+  final public func flush() -> Swift::Int
+  @objc deinit
+}
+package enum WatchRepReplay : Swift::Sendable {
+  package static var finalPassOnly: Swift::Bool {
+    get
+  }
+  package static func finalPass<T>(_ body: () -> T) -> T
+}
 package protocol WatchRepDetector : AnyObject {
   var onRepDetected: ((Swift::Int) -> Swift::Void)? { get set }
   var displayCount: Swift::Int { get }
   var repCount: Swift::Int { get }
+  var exerciseKey: Swift::String { get }
+  var repRecordsSampleOffset: Swift::Int { get }
   func processSample(accelX: Swift::Double, accelY: Swift::Double, accelZ: Swift::Double, rotX: Swift::Double, rotY: Swift::Double, rotZ: Swift::Double, gravX: Swift::Double, gravY: Swift::Double, gravZ: Swift::Double, pitch: Swift::Double, roll: Swift::Double, yaw: Swift::Double, quatW: Swift::Double?, quatX: Swift::Double?, quatY: Swift::Double?, quatZ: Swift::Double?)
   @discardableResult
   func flush() -> Swift::Int
@@ -288,16 +339,17 @@ package protocol WatchRepDetector : AnyObject {
 package protocol EndOfSetWatchDetector : AnyObject {
   func processSample(accelX: Swift::Double, accelY: Swift::Double, accelZ: Swift::Double, rotX: Swift::Double, rotY: Swift::Double, rotZ: Swift::Double, gravX: Swift::Double, gravY: Swift::Double, gravZ: Swift::Double, pitch: Swift::Double, roll: Swift::Double, yaw: Swift::Double, quatW: Swift::Double?, quatX: Swift::Double?, quatY: Swift::Double?, quatZ: Swift::Double?)
   @discardableResult
-  func flush() -> Swift::Int
+  func flush(final: Swift::Bool) -> Swift::Int
   var repCount: Swift::Int { get }
   var repSamples: [Swift::Int] { get }
   var completedSamples: [Swift::Int] { get }
   var liveWindows: [(Swift::Int?, Swift::Int?)] { get }
 }
 package enum WatchRepDetectorFactory : Swift::Sendable {
-  public static func make(workoutType: Swift::String?, expectedReps: Swift::Int?) -> any SonarFitCore::WatchRepDetector
-  public static func make(workoutType: Swift::String?, goal: SonarFitCore::RepGoal) -> any SonarFitCore::WatchRepDetector
-  package static func makeLive(workoutType: Swift::String?, goal: SonarFitCore::RepGoal, autoEnd: Swift::Bool) -> SonarFitCore::LiveSet
+  public static func make(workoutType: Swift::String?, expectedReps: Swift::Int?, prior: SonarFitCore::SquatSetReference? = nil) -> any SonarFitCore::WatchRepDetector
+  public static func make(workoutType: Swift::String?, goal: SonarFitCore::RepGoal, prior: SonarFitCore::SquatSetReference? = nil) -> any SonarFitCore::WatchRepDetector
+  package static func makeLive(workoutType: Swift::String?, goal: SonarFitCore::RepGoal, autoEnd: Swift::Bool, prior: SonarFitCore::SquatSetReference? = nil) -> SonarFitCore::LiveSet
+  package static func makeUngated(workoutType: Swift::String?, goal: SonarFitCore::RepGoal, crownTowardForearm: Swift::Bool? = nil, prior: SonarFitCore::SquatSetReference? = nil) -> any SonarFitCore::WatchRepDetector
 }
 public struct CountdownState {
   public let startDate: Foundation::Date
@@ -307,6 +359,35 @@ public struct CountdownState {
   public func isCompleted(at date: Foundation::Date = Date()) -> Swift::Bool
   public func remainingTime(at date: Foundation::Date = Date()) -> Foundation::TimeInterval
   public func remainingSeconds(at date: Foundation::Date = Date()) -> Swift::Int
+}
+public struct SonarFitSetData : Swift::Equatable, Swift::Codable {
+  public let exercise: SonarFitCore::WorkoutType
+  public let setIndex: Swift::Int
+  public let json: Foundation::Data
+  public init(exercise: SonarFitCore::WorkoutType, setIndex: Swift::Int, json: Foundation::Data)
+  public var jsonString: Swift::String {
+    get
+  }
+  public var dictionary: [Swift::String : Any] {
+    get
+  }
+  public static func == (a: SonarFitCore::SonarFitSetData, b: SonarFitCore::SonarFitSetData) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct SonarFitExerciseData : Swift::Equatable, Swift::Codable {
+  public let exercise: SonarFitCore::WorkoutType
+  public let json: Foundation::Data
+  public init(exercise: SonarFitCore::WorkoutType, json: Foundation::Data)
+  public var jsonString: Swift::String {
+    get
+  }
+  public var dictionary: [Swift::String : Any] {
+    get
+  }
+  public static func == (a: SonarFitCore::SonarFitExerciseData, b: SonarFitCore::SonarFitExerciseData) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
 }
 public struct RestTimerState : Swift::Codable {
   public var startDate: Foundation::Date
@@ -464,9 +545,10 @@ public struct WorkoutResult : Swift::Codable {
   public let targetRepsPerSet: Swift::Int
   public let totalRepsCompleted: Swift::Int
   public let totalTargetReps: Swift::Int
-  public init(workoutType: SonarFitCore::WorkoutType, deviceType: SonarFitCore::DeviceType, startTime: Foundation::Date, endTime: Foundation::Date, totalDuration: Foundation::TimeInterval, status: SonarFitCore::WorkoutStatus, completionPercentage: Swift::Double, sets: [SonarFitCore::WorkoutSet], targetSets: Swift::Int, targetRepsPerSet: Swift::Int, totalRepsCompleted: Swift::Int, totalTargetReps: Swift::Int)
-  public func encode(to encoder: any Swift::Encoder) throws
+  public let exerciseData: [SonarFitCore::SonarFitExerciseData]
+  public init(workoutType: SonarFitCore::WorkoutType, deviceType: SonarFitCore::DeviceType, startTime: Foundation::Date, endTime: Foundation::Date, totalDuration: Foundation::TimeInterval, status: SonarFitCore::WorkoutStatus, completionPercentage: Swift::Double, sets: [SonarFitCore::WorkoutSet], targetSets: Swift::Int, targetRepsPerSet: Swift::Int, totalRepsCompleted: Swift::Int, totalTargetReps: Swift::Int, exerciseData: [SonarFitCore::SonarFitExerciseData] = [])
   public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
 }
 public struct WorkoutSet : Swift::Codable {
   public let setNumber: Swift::Int
@@ -487,7 +569,7 @@ public enum WorkoutStatus : Swift::Codable {
   public init(from decoder: any Swift::Decoder) throws
 }
 extension SonarFitCore::WorkoutResult {
-  public static func from(session: SonarFitCore::WorkoutSession, endTime: Foundation::Date = Date(), status: SonarFitCore::WorkoutStatus) -> SonarFitCore::WorkoutResult
+  public static func from(session: SonarFitCore::WorkoutSession, endTime: Foundation::Date = Date(), status: SonarFitCore::WorkoutStatus, exerciseData: [SonarFitCore::SonarFitExerciseData] = []) -> SonarFitCore::WorkoutResult
 }
 public struct WorkoutSession {
   public var config: SonarFitCore::WorkoutConfig
@@ -865,6 +947,8 @@ public enum SonarFitHeadlessEvent {
   case setEnded(SonarFitCore::SonarFitSetResult, setIndex: Swift::Int)
   case setCancelled(setIndex: Swift::Int)
   case workoutEnded(setsCounted: Swift::Int)
+  case setData(SonarFitCore::SonarFitSetData, exercise: SonarFitCore::SonarFitExerciseData)
+  case workoutData([SonarFitCore::SonarFitExerciseData])
 }
 extension SonarFitCore::WorkoutType {
   public static var watchSupported: [SonarFitCore::WorkoutType] {
@@ -909,6 +993,59 @@ extension SonarFitCore::SonarFitSDK {
   public static func _headlessSetCancelled(setIndex: Swift::Int)
   public static func _headlessWorkoutEnded(meteredByWatch: Swift::Bool = false, workoutUUID: Swift::String? = nil)
 }
+public enum SonarFitRepDataWire {
+  public static let headlessSetData: Swift::String
+  public static let headlessWorkoutData: Swift::String
+  public static let watchSetData: Swift::String
+  public static let watchSetFinalCount: Swift::String
+  public static let watchSetClosed: Swift::String
+  public static let guaranteedEvents: Swift::Set<Swift::String>
+  public static let schema: Swift::String
+  public static let keySchema: Swift::String
+  public static let keyExerciseKey: Swift::String
+  public static let keySetData: Swift::String
+  public static let keySetDataEncoding: Swift::String
+  public static let keySetIndex: Swift::String
+  public static let keyExercise: Swift::String
+  public static let keyReps: Swift::String
+  public static let keyWorkoutUUID: Swift::String
+  public static let maxSetBlockBytes: Swift::Int
+  public static func setDataPayload(setIndex: Swift::Int, exercise: Swift::String, exerciseKey: Swift::String, workoutUUID: Swift::String?, reps: Swift::Int, json: Foundation::Data) -> [Swift::String : Any]
+}
+final package class SonarFitSampleClock {
+  package init()
+  final package func reset()
+  final package func tick(_ t: Foundation::TimeInterval)
+  final package var rate: Swift::Double? {
+    get
+  }
+  @objc deinit
+}
+package struct SonarFitRepCapture : Swift::Sendable {
+  package let exerciseKey: Swift::String
+  package let sampleOffset: Swift::Int
+  package init?(detector: (any SonarFitCore::WatchRepDetector)?, skipped: Swift::Int = 0)
+  package var count: Swift::Int {
+    get
+  }
+  package var firstRepStart: Foundation::TimeInterval {
+    get
+  }
+  package var lastRepAt: Foundation::TimeInterval {
+    get
+  }
+  package func setBlockJSON(setNumber: Swift::Int, restBefore: Foundation::TimeInterval?, sampleRate: Swift::Double? = nil) -> Foundation::Data?
+}
+extension SonarFitCore::SonarFitSDK {
+  package static func _repDataReceived(_ payload: [Swift::String : Any], ownScreen: Swift::Bool) -> (set: SonarFitCore::SonarFitSetData, exercise: SonarFitCore::SonarFitExerciseData)?
+  package static func _ownSetClosed(_ payload: [Swift::String : Any])
+  package static func _repDataWorkout(workoutUUID: Swift::String?) -> [SonarFitCore::SonarFitExerciseData]
+  package static func _observeOwnRepData(_ handler: ((SonarFitCore::SonarFitSetData, [SonarFitCore::SonarFitExerciseData]) -> Swift::Void)?)
+}
+package enum RestWindowIdle : Swift::Sendable {
+  package static func canClose(exerciseKey: Swift::String, up: [Swift::Double], lastTickSample: Swift::Int, grav: [(Swift::Double, Swift::Double, Swift::Double)]? = nil) -> Swift::Bool
+  package static func canClose(exerciseKey: Swift::String, samples: [SonarFitCore::RawSetRecorder.SonarFitCore::Sample], lastTickSample: Swift::Int) -> Swift::Bool
+}
 @available(iOS 17.0, watchOS 10.0, macOS 10.15, *)
 public class SonarFitWorkout : Foundation::ObservableObject, SonarFitCore::WorkoutEngineDelegate {
   @Combine::Published<SonarFitCore::WorkoutState> @_projectedValueProperty($state) public var state: SonarFitCore::WorkoutState {
@@ -951,6 +1088,18 @@ public class SonarFitWorkout : Foundation::ObservableObject, SonarFitCore::Worko
     get
   }
   public var $result: Combine::Published<SonarFitCore::WorkoutResult?>.Combine::Publisher {
+    get
+  }
+  @Combine::Published<[SonarFitCore::SonarFitSetData]> @_projectedValueProperty($setData) public var setData: [SonarFitCore::SonarFitSetData] {
+    get
+  }
+  public var $setData: Combine::Published<[SonarFitCore::SonarFitSetData]>.Combine::Publisher {
+    get
+  }
+  @Combine::Published<[SonarFitCore::SonarFitExerciseData]> @_projectedValueProperty($exerciseData) public var exerciseData: [SonarFitCore::SonarFitExerciseData] {
+    get
+  }
+  public var $exerciseData: Combine::Published<[SonarFitCore::SonarFitExerciseData]>.Combine::Publisher {
     get
   }
   @Combine::Published<SonarFitCore::PendingSetReview?> @_projectedValueProperty($pendingSetReview) public var pendingSetReview: SonarFitCore::PendingSetReview? {
@@ -1029,6 +1178,7 @@ public class SonarFitWorkout : Foundation::ObservableObject, SonarFitCore::Worko
   public var onDeviceChange: ((SonarFitCore::DeviceType) -> Swift::Void)?
   public var onSendWatchMessage: (([Swift::String : Any]) -> Swift::Void)?
   public init(config: SonarFitCore::WorkoutConfig, engine: SonarFitCore::WorkoutEngine)
+  @objc deinit
   public func start()
   public func pause()
   public func resume()
@@ -1085,7 +1235,6 @@ public class SonarFitWorkout : Foundation::ObservableObject, SonarFitCore::Worko
   public func workoutEngine(_ engine: SonarFitCore::WorkoutEngine, shouldEndWatchWorkout result: SonarFitCore::WorkoutResult?)
   @available(macOS 10.15, iOS 17.0, watchOS 10.0, *)
   public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher
-  @objc deinit
 }
 public struct PendingSetReview : Swift::Equatable {
   public let setIndex: Swift::Int
@@ -1130,6 +1279,7 @@ extension SonarFitCore::SonarFitSDK {
     get
   }
   public static func recordSetReview(setIndex: Swift::Int, verdict: SonarFitCore::SetReviewVerdict)
+  public static var _setReviewCountObserver: ((_ setIndex: Swift::Int, _ reps: Swift::Int) -> Swift::Void)?
   public static func discardSet(setIndex: Swift::Int)
   public static var _resolvedRawDataCollection: Swift::Bool? {
     get
