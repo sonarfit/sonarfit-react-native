@@ -6,6 +6,7 @@ React Native integration for SonarFit SDK - automatic rep counting from motion s
 
 - Automatic rep counting from motion sensors — Squats & Deadlifts on AirPods; Squats, Deadlifts, Bench Press, Shoulder Press, Bicep Curls, Bent-Over Rows, Lateral Raises, Front Raises & Chest Flies on Apple Watch
 - Real-time workout tracking
+- Rep data on Apple Watch: every set described rep by rep (duration, distance and speed of the lowering and the lifting, pauses), as plain objects ready for a coach, human or AI
 - Support for Apple Watch and AirPods motion sensors
 - Native iOS integration with React Native bridge
 - TypeScript support
@@ -153,8 +154,43 @@ interface WorkoutResult {
     setNumber: number;
     repsCompleted: number;
   }>;
+  exerciseData?: ExerciseData[];   // Apple Watch workouts: see "Rep data" below
 }
 ```
+
+### Rep data
+
+After an Apple Watch workout, `result.exerciseData` holds one entry per exercise: every set described rep by rep, and each rep compared across the sets. It is absent when there is no rep data (an AirPods workout, a cancelled workout).
+
+```typescript
+const result = await SonarFitSDK.presentWorkout(config);
+
+for (const exercise of result.exerciseData ?? []) {
+  for (const set of exercise.sets) {
+    for (const rep of set.reps) {
+      console.log(
+        `set ${set.setNumber} rep ${rep.repNumber}:`,
+        `lifted in ${rep.concentric?.durationSeconds}s at ${rep.concentric?.averageSpeedMps} m/s,`,
+        `lowered in ${rep.eccentric?.durationSeconds}s`
+      );
+    }
+  }
+  await coach.send(JSON.stringify(exercise));   // the whole exercise, as JSON
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `eccentric` / `concentric` | The two halves of a rep: the weight coming back under control, and the lifter working against it. `firstPhase` on the set says which comes first (a squat lowers first, a deadlift lifts first). |
+| `durationSeconds`, `distanceMetres` | How long the half took, and how far the wrist travelled vertically. |
+| `averageSpeedMps`, `peakSpeedMps`, `peakSpeedTimeFraction` | Average and top speed, and when the top speed came (0 start, 1 end). |
+| `angularTravelDegrees` | The angle the forearm swept (bicep curl, lateral raise, front raise, chest fly). |
+| `pauseAtTurnSeconds`, `pauseAfterRepSeconds` | The pause between the two halves, and before the next rep. |
+| `restBeforeSeconds` | From the previous set's last rep to this set's first; `null` for the first set. |
+| `summary` | Each measurement over the set's reps: first rep, last rep, mean, fastest and slowest. |
+| `repsAcrossSets` | Each rep number once, with every measurement keyed by set (`set1`, `set2`, …). |
+
+Every number is a measurement of what the lifter did; SonarFit does not judge it. Reps done past the target are included. The `ExerciseData`, `SetData`, `RepData` and `RepPhaseData` types are exported; the full format (schema `sonarfit.exercise/4`) is in the [iOS integration guide](https://github.com/sonarfit/sonarfit-ios/blob/main/INTEGRATION.md). Requires SonarFit 3.0.0.
 
 ## Debugging
 

@@ -56,6 +56,66 @@ export interface WorkoutResult {
   totalTargetReps?: number;
   /** Array of completed sets with rep counts */
   sets?: WorkoutSet[];
+  /**
+   * What the lifter did, rep by rep: one entry per exercise (Apple Watch workouts only).
+   * Each entry holds the sets described when the workout ended (`sets`) and every rep compared
+   * across those sets (`repsAcrossSets`). Absent when there is no rep data.
+   */
+  exerciseData?: ExerciseData[];
+}
+
+/** One half of a rep (the lowering or the lifting). A measurement the watch could not take is absent. */
+export interface RepPhaseData {
+  durationSeconds?: number;
+  distanceMetres?: number;
+  averageSpeedMps?: number;
+  peakSpeedMps?: number;
+  /** When the peak speed came, as a fraction of the half's duration (0 start, 1 end) */
+  peakSpeedTimeFraction?: number;
+  /** Curl, raises and chest fly only */
+  angularTravelDegrees?: number;
+  /** Chest fly only */
+  averageSpeedDegreesPerSecond?: number;
+  /** Chest fly only */
+  peakSpeedDegreesPerSecond?: number;
+  /** Present (true) only when the recording ended before this half was seen to finish */
+  cutShort?: boolean;
+}
+
+export interface RepData {
+  /** 1-indexed within the set */
+  repNumber: number;
+  startSecondsIntoSet: number;
+  eccentric?: RepPhaseData;
+  concentric?: RepPhaseData;
+  pauseAtTurnSeconds?: number;
+  /** Absent on the last rep of a set */
+  pauseAfterRepSeconds?: number;
+}
+
+export interface SetData {
+  /** This set among the sets of its exercise in the workout (1-indexed) */
+  setNumber: number;
+  /** Which half a rep of this exercise starts with */
+  firstPhase: 'eccentric' | 'concentric';
+  repCount: number;
+  /** Seconds from the previous set's last rep to this set's first; null for the first set */
+  restBeforeSeconds: number | null;
+  movingSeconds: number;
+  pausedSeconds: number;
+  /** Each measurement over the set's reps (first, last, mean, and the rep that stands out) */
+  summary: Record<string, unknown>;
+  reps: RepData[];
+}
+
+/** Every set of one exercise in a workout (schema `sonarfit.exercise/4`). */
+export interface ExerciseData {
+  schema: string;
+  /** The exercise as the format names it, e.g. 'squat', 'row' */
+  exercise: string;
+  sets: SetData[];
+  /** Rep 1 of every set side by side, then rep 2, …: values keyed 'set1', 'set2', … */
+  repsAcrossSets: Array<Record<string, unknown>>;
 }
 
 export class SonarFitSDK {

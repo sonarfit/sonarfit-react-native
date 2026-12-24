@@ -48,7 +48,7 @@ class SonarFitSDKModule: NSObject {
                 onCompletion: { result in
                     if let result = result {
                         // Convert WorkoutResult to dictionary
-                        let resultDict: [String: Any] = [
+                        var resultDict: [String: Any] = [
                             "completed": result.status == .completed,
                             "workoutType": result.workoutType.rawValue,
                             "deviceType": result.deviceType.rawValue,
@@ -67,6 +67,12 @@ class SonarFitSDKModule: NSObject {
                                 ]
                             }
                         ]
+                        // Rep data (Apple Watch workouts): one object per exercise, schema
+                        // `sonarfit.exercise/4`, as parsed JSON. Left out when there is none.
+                        let exerciseData = result.exerciseData.map { $0.dictionary }.filter { !$0.isEmpty }
+                        if !exerciseData.isEmpty {
+                            resultDict["exerciseData"] = exerciseData
+                        }
                         resolve(resultDict)
                     } else {
                         // Workout cancelled
