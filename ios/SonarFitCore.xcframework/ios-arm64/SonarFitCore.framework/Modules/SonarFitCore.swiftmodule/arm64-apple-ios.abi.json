@@ -47192,1890 +47192,2625 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 7861,
+      "offset": 7863,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 8004,
+      "length": 4,
+      "value": "0.02"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8112,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 8142,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 8249,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 8416,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Dictionary",
-      "offset": 8169,
+      "offset": 8724,
       "length": 17,
       "value": "[(\"deadlift\", 3.5)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 8213,
+      "offset": 8768,
       "length": 3,
       "value": "2.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 8616,
+      "offset": 9171,
       "length": 4,
       "value": "0.03"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 8749,
+      "offset": 9304,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 8882,
+      "offset": 9437,
       "length": 4,
       "value": "0.85"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 9013,
+      "offset": 9568,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 9427,
+      "offset": 9982,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10112,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 9801,
+      "offset": 10504,
       "length": 65,
       "value": "[0.013359200027856505, 0.02671840005571301, 0.013359200027856505]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 9910,
+      "offset": 10613,
       "length": 46,
       "value": "[1.0, -1.6474599810769768, 0.7008967811884027]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10001,
+      "offset": 10704,
       "length": 41,
       "value": "[0.9866407999721453, -0.6875375811605474]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10121,
+      "offset": 10824,
       "length": 63,
       "value": "[0.06745527388907191, 0.13491054777814382, 0.06745527388907191]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10228,
+      "offset": 10931,
       "length": 46,
       "value": "[1.0, -1.1429805025399011, 0.4128015980961887]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10319,
+      "offset": 11022,
       "length": 41,
       "value": "[0.9325447261109283, -0.3453463242071169]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10446,
+      "offset": 11149,
       "length": 61,
       "value": "[0.9955669720176472, -1.9911339440352944, 0.9955669720176472]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10550,
+      "offset": 11253,
       "length": 46,
       "value": "[1.0, -1.9911142922016536, 0.9911535958689355]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 10640,
+      "offset": 11343,
       "length": 41,
       "value": "[-0.9955669720176472, 0.9955669720176472]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 13075,
+      "offset": 13778,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 13110,
+      "offset": 13813,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 13131,
+      "offset": 13834,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 21524,
+      "offset": 22227,
       "length": 4,
       "value": "0.05"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 22173,
+      "offset": 22876,
       "length": 4,
       "value": "0.05"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 23513,
+      "offset": 24216,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 23537,
+      "offset": 24240,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 26846,
+      "offset": 27549,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 26862,
+      "offset": 27565,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 26943,
+      "offset": 27646,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 26962,
+      "offset": 27665,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28272,
+      "offset": 28975,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28305,
+      "offset": 29008,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 28318,
+      "offset": 29021,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 28371,
+      "offset": 29074,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28390,
+      "offset": 29093,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28496,
+      "offset": 29199,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28519,
+      "offset": 29222,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28529,
+      "offset": 29232,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28595,
+      "offset": 29298,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28639,
+      "offset": 29342,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28902,
+      "offset": 29605,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28909,
+      "offset": 29612,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 28959,
+      "offset": 29662,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29216,
+      "offset": 30942,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29324,
+      "offset": 30980,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29362,
+      "offset": 31049,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29412,
+      "offset": 31077,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29435,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 29440,
+      "offset": 31082,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29463,
+      "offset": 31110,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29513,
+      "offset": 31175,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 29668,
+      "offset": 31313,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31421,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31459,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31509,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31532,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31537,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31560,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31610,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 31765,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30080,
+      "offset": 32177,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30122,
+      "offset": 32219,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 30163,
+      "offset": 32260,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30214,
+      "offset": 32311,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30241,
+      "offset": 32338,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30260,
+      "offset": 32357,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30363,
+      "offset": 32460,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30403,
+      "offset": 32500,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30508,
+      "offset": 32605,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30548,
+      "offset": 32645,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30589,
+      "offset": 32686,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30638,
+      "offset": 32735,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30709,
+      "offset": 32806,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30713,
+      "offset": 32810,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30791,
+      "offset": 32888,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 30968,
+      "offset": 33065,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31063,
+      "offset": 33160,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31068,
+      "offset": 33165,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 31260,
+      "offset": 33495,
       "length": 5,
       "value": "180.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31280,
+      "offset": 33515,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31329,
+      "offset": 33564,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31452,
+      "offset": 33687,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 31455,
+      "offset": 33690,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 33599,
+      "offset": 35875,
       "length": 9,
       "value": "\"lifting\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 33639,
+      "offset": 35915,
       "length": 10,
       "value": "\"lowering\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 33652,
+      "offset": 35928,
       "length": 9,
       "value": "\"lifting\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 33664,
+      "offset": 35940,
       "length": 10,
       "value": "\"lowering\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 34217,
+      "offset": 36493,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 34392,
+      "offset": 36668,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 34539,
+      "offset": 36815,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 34590,
+      "offset": 36866,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 34900,
+      "offset": 37176,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 34964,
+      "offset": 37240,
       "length": 9,
       "value": "\"lifting\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 35040,
+      "offset": 37316,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 35123,
+      "offset": 39492,
       "length": 9,
       "value": "\"lifting\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 35739,
+      "offset": 40108,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 35837,
+      "offset": 40206,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 35990,
+      "offset": 40539,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36073,
+      "offset": 40622,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36080,
+      "offset": 40629,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36111,
+      "offset": 40660,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36141,
+      "offset": 40690,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36148,
+      "offset": 40697,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36295,
+      "offset": 40844,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 36355,
+      "offset": 40904,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36442,
+      "offset": 40991,
       "length": 10,
       "value": "\"lowering\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36455,
+      "offset": 41004,
       "length": 13,
       "value": "\"pauseBottom\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36471,
+      "offset": 41020,
       "length": 10,
       "value": "\"pauseTop\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36514,
+      "offset": 41063,
       "length": 10,
       "value": "\"lowering\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36527,
+      "offset": 41076,
       "length": 10,
       "value": "\"pauseTop\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36540,
+      "offset": 41089,
       "length": 13,
       "value": "\"pauseBottom\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 36582,
-      "length": 9,
-      "value": "\"lifting\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 36666,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 36811,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 36906,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 37124,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "FloatLiteral",
-      "offset": 37491,
-      "length": 3,
-      "value": "0.0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "FloatLiteral",
-      "offset": 37527,
-      "length": 3,
-      "value": "0.0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 39332,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "StringLiteral",
-      "offset": 39442,
-      "length": 10,
-      "value": "\"lowering\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 39479,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 39517,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "StringLiteral",
-      "offset": 39594,
-      "length": 9,
-      "value": "\"lifting\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 39610,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "StringLiteral",
-      "offset": 39664,
-      "length": 9,
-      "value": "\"lifting\""
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 39680,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 40826,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "FloatLiteral",
-      "offset": 40835,
-      "length": 3,
-      "value": "0.0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
       "offset": 41131,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41215,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41360,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 41455,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41673,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 41512,
-      "length": 1,
-      "value": "0"
+      "kind": "FloatLiteral",
+      "offset": 42040,
+      "length": 3,
+      "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 41521,
+      "offset": 42076,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 41836,
+      "offset": 43881,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 43991,
+      "length": 10,
+      "value": "\"lowering\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 52546,
+      "offset": 44028,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44066,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 44143,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44159,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 44213,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44229,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 54234,
+      "offset": 45375,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 45384,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 45844,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46225,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 46234,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46713,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 57435,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 59123,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57104,
+      "offset": 61993,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57695,
+      "offset": 62584,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57738,
+      "offset": 62627,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57812,
+      "offset": 62701,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57837,
+      "offset": 62726,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57856,
+      "offset": 62745,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 57892,
+      "offset": 62781,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 58060,
+      "offset": 62949,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 58079,
+      "offset": 62968,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59538,
+      "offset": 64427,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59557,
+      "offset": 64446,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59665,
+      "offset": 64554,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59685,
+      "offset": 64574,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59819,
+      "offset": 64708,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 59847,
+      "offset": 64736,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 60545,
+      "offset": 65434,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 61231,
+      "offset": 66120,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 61260,
+      "offset": 66149,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61306,
+      "offset": 66195,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61340,
+      "offset": 66229,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61349,
+      "offset": 66238,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61487,
+      "offset": 66376,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61646,
+      "offset": 66535,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Dictionary",
-      "offset": 61743,
+      "offset": 66632,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61845,
+      "offset": 66734,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 61918,
+      "offset": 66807,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 62060,
+      "offset": 66949,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62138,
+      "offset": 67027,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 62207,
+      "offset": 67096,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62345,
+      "offset": 67234,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62429,
+      "offset": 67318,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62530,
+      "offset": 67419,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62639,
+      "offset": 67528,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62861,
+      "offset": 67750,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 62948,
+      "offset": 67837,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 63053,
+      "offset": 67942,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 63795,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 63809,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 65517,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 65620,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 65679,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 66210,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66673,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66696,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66777,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66859,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66888,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66929,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 66986,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 67043,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 67047,
+      "offset": 70919,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 67111,
+      "offset": 71162,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71343,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71544,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 67115,
+      "offset": 71592,
       "length": 1,
-      "value": "2"
+      "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 67223,
+      "offset": 71635,
       "length": 1,
-      "value": "2"
+      "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 67745,
-      "length": 2,
-      "value": "[]"
+      "kind": "IntegerLiteral",
+      "offset": 71727,
+      "length": 1,
+      "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Dictionary",
-      "offset": 67784,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 67859,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Dictionary",
-      "offset": 67908,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 71035,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 71060,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 71085,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "BooleanLiteral",
-      "offset": 71137,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
-      "offset": 71695,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "Array",
+      "kind": "IntegerLiteral",
       "offset": 71752,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71771,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71807,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71896,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 71915,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 72078,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 72107,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 71797,
+      "offset": 72273,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 72421,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Dictionary",
+      "offset": 72548,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 72650,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 72723,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73037,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 73115,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 73219,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73369,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73403,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73434,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73437,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 73525,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73595,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 73660,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73817,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 73970,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74050,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74143,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74193,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74399,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74478,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 74569,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 75311,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 75325,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 77033,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 77136,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 77195,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 77726,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78189,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78212,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78293,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78375,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78404,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78445,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78502,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78559,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78563,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78627,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78631,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 78739,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 79330,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Dictionary",
+      "offset": 79369,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 79444,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Dictionary",
+      "offset": 79493,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 80763,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83508,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83533,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83558,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83610,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83634,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "BooleanLiteral",
+      "offset": 83661,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 84219,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 84276,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 84321,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 71956,
+      "offset": 84480,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 71963,
+      "offset": 84487,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 72174,
+      "offset": 84635,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 72240,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 72260,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 72509,
+      "offset": 84795,
       "length": 9,
       "value": "\"lifting\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "StringLiteral",
-      "offset": 72523,
+      "offset": 84809,
       "length": 10,
       "value": "\"lowering\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72536,
+      "offset": 84822,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72541,
+      "offset": 84827,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 84855,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 85848,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72575,
+      "offset": 85884,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 85949,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 85974,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86029,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72603,
+      "offset": 86559,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86655,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86663,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86693,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86724,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86783,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86887,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 86896,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87037,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 87042,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87100,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 87117,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87204,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87224,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87446,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 87474,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72759,
+      "offset": 87630,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 72795,
+      "offset": 87666,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 82160,
+      "offset": 97031,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 82224,
+      "offset": 97095,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 82262,
+      "offset": 97133,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 82849,
+      "offset": 97720,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 82873,
+      "offset": 97744,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "BooleanLiteral",
-      "offset": 83031,
+      "offset": 97902,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 83069,
+      "offset": 97940,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 83103,
+      "offset": 97974,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 83171,
+      "offset": 98042,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 83659,
+      "offset": 98193,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 98340,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "Array",
+      "offset": 98709,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 84990,
+      "offset": 100085,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 85064,
+      "offset": 100159,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 85133,
+      "offset": 100228,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 85199,
+      "offset": 100294,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 85312,
+      "offset": 100407,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 86057,
+      "offset": 101152,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 86081,
+      "offset": 101176,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 86116,
+      "offset": 101211,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 86391,
+      "offset": 101486,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 87431,
+      "offset": 102526,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 87597,
+      "offset": 102692,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 87620,
+      "offset": 102715,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88323,
+      "offset": 103418,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88390,
+      "offset": 103485,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88477,
+      "offset": 103572,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88544,
+      "offset": 103639,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88548,
+      "offset": 103643,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88654,
+      "offset": 103749,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 88701,
+      "offset": 103796,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89011,
+      "offset": 104106,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89038,
+      "offset": 104133,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89107,
+      "offset": 104202,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89127,
+      "offset": 104222,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89252,
+      "offset": 104347,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89431,
+      "offset": 104526,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89454,
+      "offset": 104549,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 89542,
+      "offset": 104637,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 90366,
+      "offset": 105461,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 90523,
+      "offset": 105618,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 90595,
+      "offset": 105690,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 90924,
+      "offset": 106019,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 91503,
+      "offset": 106598,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 91548,
+      "offset": 106643,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 91760,
+      "offset": 106855,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110171,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110211,
+      "length": 10,
+      "value": "\"lowering\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110224,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110236,
+      "length": 10,
+      "value": "\"lowering\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110279,
+      "length": 10,
+      "value": "\"lowering\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110292,
+      "length": 13,
+      "value": "\"pauseBottom\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110308,
+      "length": 10,
+      "value": "\"pauseTop\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 110446,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 110518,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 110536,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 110599,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 110611,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 110617,
+      "length": 4,
+      "value": "-1.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 110949,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111214,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111262,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111311,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111338,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "StringLiteral",
+      "offset": 111378,
+      "length": 9,
+      "value": "\"lifting\""
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111530,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 111570,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111628,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 111636,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 111991,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 112148,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 112175,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 112364,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 112757,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 112880,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 93451,
+      "offset": 116355,
       "length": 18,
       "value": "[\"shoulder_press\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 93505,
+      "offset": 116409,
       "length": 4,
       "value": "55.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 93544,
+      "offset": 116448,
       "length": 4,
       "value": "25.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 93583,
+      "offset": 116487,
       "length": 4,
       "value": "20.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 93882,
+      "offset": 116786,
       "length": 4,
       "value": "35.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 101655,
+      "offset": 125728,
+      "length": 3,
+      "value": "1.5"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 125758,
+      "length": 3,
+      "value": "1.3"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 125789,
+      "length": 4,
+      "value": "0.75"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
+      "kind": "FloatLiteral",
+      "offset": 127651,
       "length": 4,
       "value": "0.08"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 101789,
+      "offset": 127785,
       "length": 3,
       "value": "4.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Array",
-      "offset": 104912,
+      "offset": 130908,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 107801,
+      "offset": 133797,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 107815,
+      "offset": 133811,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 107839,
+      "offset": 133835,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 107849,
+      "offset": 133845,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 107859,
+      "offset": 133855,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 107910,
+      "offset": 133906,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 107913,
+      "offset": 133909,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 108027,
+      "offset": 134023,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 108114,
+      "offset": 134110,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 108128,
+      "offset": 134124,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 108353,
+      "offset": 134349,
       "length": 5,
       "value": "1e-12"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 108384,
+      "offset": 134380,
       "length": 4,
       "value": "-1.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 108394,
+      "offset": 134390,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "FloatLiteral",
-      "offset": 108409,
+      "offset": 134405,
       "length": 5,
       "value": "180.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "Dictionary",
-      "offset": 108651,
+      "offset": 134647,
       "length": 35,
       "value": "[(\"squat\", 40.0), (\"benchpress\", 40.0)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepMetrics.swift",
       "kind": "IntegerLiteral",
-      "offset": 108720,
+      "offset": 134716,
       "length": 2,
       "value": "10"
     },
@@ -49152,91 +49887,98 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "IntegerLiteral",
-      "offset": 3397,
+      "offset": 1903,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "IntegerLiteral",
-      "offset": 3450,
+      "offset": 4006,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "IntegerLiteral",
-      "offset": 3718,
+      "offset": 4059,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4327,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 3898,
+      "offset": 4507,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 3950,
+      "offset": 4559,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 4048,
+      "offset": 4657,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "IntegerLiteral",
-      "offset": 4106,
+      "offset": 4715,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "IntegerLiteral",
-      "offset": 4156,
+      "offset": 4765,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "StringLiteral",
-      "offset": 4317,
+      "offset": 4926,
       "length": 10,
       "value": "\"pauseTop\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 4414,
+      "offset": 5023,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 4472,
+      "offset": 5081,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "BooleanLiteral",
-      "offset": 4630,
+      "offset": 5359,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/RepRecord.swift",
       "kind": "Dictionary",
-      "offset": 8612,
+      "offset": 10163,
       "length": 252,
       "value": "[(\"squat\", \"lowering\"), (\"benchpress\", \"lowering\"), (\"chest_fly\", \"lowering\"), (\"deadlift\", \"lifting\"), (\"shoulder_press\", \"lifting\"), (\"bicep_curl\", \"lifting\"), (\"row\", \"lifting\"), (\"lateral_raise\", \"lifting\"), (\"front_raise\", \"lifting\")]"
     },
@@ -50216,7 +50958,7 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetFormat.swift",
       "kind": "IntegerLiteral",
-      "offset": 11662,
+      "offset": 12214,
       "length": 1,
       "value": "1"
     },
@@ -50762,280 +51504,280 @@
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Dictionary",
-      "offset": 5412,
+      "offset": 5500,
       "length": 19,
       "value": "[(\"bicep_curl\", 100)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Dictionary",
-      "offset": 5476,
-      "length": 31,
-      "value": "[(\"squat\", 150), (\"deadlift\", 150)]"
+      "offset": 5564,
+      "length": 54,
+      "value": "[(\"squat\", 150), (\"deadlift\", 150), (\"shoulder_press\", 150)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Dictionary",
-      "offset": 5548,
+      "offset": 5659,
       "length": 31,
       "value": "[(\"squat\", 125), (\"deadlift\", 125)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 6279,
+      "offset": 8524,
       "length": 9,
       "value": "[\"squat\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 6334,
-      "length": 12,
-      "value": "[\"deadlift\"]"
+      "offset": 8579,
+      "length": 30,
+      "value": "[\"deadlift\", \"shoulder_press\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 6714,
+      "offset": 8977,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 6755,
+      "offset": 9018,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 6835,
+      "offset": 9098,
       "length": 3,
       "value": "0.4"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 6933,
+      "offset": 9196,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 6995,
+      "offset": 9258,
       "length": 4,
       "value": "0.08"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 7147,
+      "offset": 9410,
       "length": 4,
       "value": "0.35"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 7185,
+      "offset": 9448,
       "length": 4,
       "value": "0.15"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 7226,
+      "offset": 9489,
       "length": 4,
       "value": "0.60"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 7261,
+      "offset": 9524,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 7917,
+      "offset": 10180,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Dictionary",
-      "offset": 8799,
+      "offset": 11062,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 11126,
+      "offset": 13389,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 11392,
+      "offset": 13655,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 11446,
+      "offset": 13709,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 11469,
+      "offset": 13732,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 11493,
+      "offset": 13756,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 11521,
+      "offset": 13784,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "BooleanLiteral",
-      "offset": 11632,
+      "offset": 13895,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 11665,
+      "offset": 13928,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 11779,
+      "offset": 14042,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 13667,
+      "offset": 15930,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14211,
+      "offset": 16474,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14245,
+      "offset": 16508,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14297,
+      "offset": 16560,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14333,
+      "offset": 16596,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14391,
+      "offset": 16654,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14406,
+      "offset": 16669,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14416,
+      "offset": 16679,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14443,
+      "offset": 16706,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 14491,
+      "offset": 16754,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "Array",
-      "offset": 14595,
+      "offset": 16858,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 14659,
+      "offset": 16922,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 14734,
+      "offset": 16997,
       "length": 4,
       "value": "50.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "FloatLiteral",
-      "offset": 14791,
+      "offset": 17054,
       "length": 4,
       "value": "50.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SetOnsetGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 15192,
+      "offset": 17455,
       "length": 1,
       "value": "1"
     },
@@ -52520,321 +53262,412 @@
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Dictionary",
       "offset": 3517,
-      "length": 17,
-      "value": "[(\"deadlift\", 2.2)]"
+      "length": 40,
+      "value": "[(\"deadlift\", 2.2), (\"shoulder_press\", 5.8)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 3806,
+      "offset": 3829,
       "length": 9,
       "value": "[\"squat\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Dictionary",
-      "offset": 3984,
-      "length": 17,
-      "value": "[(\"deadlift\", 3.0)]"
+      "offset": 4007,
+      "length": 40,
+      "value": "[(\"deadlift\", 3.0), (\"shoulder_press\", 5.8)]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 4506,
+      "offset": 4552,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 4649,
+      "offset": 4695,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 4796,
+      "offset": 4842,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 5714,
+      "offset": 5760,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 6129,
+      "offset": 6175,
       "length": 3,
       "value": "2.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 6579,
+      "offset": 6625,
       "length": 12,
       "value": "[\"deadlift\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 6743,
+      "offset": 6789,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 6865,
+      "offset": 6911,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 8999,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 9046,
+      "length": 4,
+      "value": "50.0"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Dictionary",
+      "offset": 9095,
+      "length": 24,
+      "value": "[(\"shoulder_press\", 0.25)]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 9162,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 9354,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 9416,
+      "length": 21,
+      "value": "[\"squat\", \"deadlift\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 9480,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 9755,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 10629,
+      "length": 4,
+      "value": "0.75"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 10668,
+      "length": 3,
+      "value": "0.7"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Dictionary",
+      "offset": 11054,
+      "length": 24,
+      "value": "[(\"shoulder_press\", 0.42)]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 11343,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 7476,
+      "offset": 11386,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 7639,
+      "offset": 11549,
       "length": 4,
       "value": "25.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 7723,
+      "offset": 11633,
       "length": 3,
       "value": "3.5"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 7809,
+      "offset": 11719,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "FloatLiteral",
-      "offset": 7843,
+      "offset": 11753,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 9768,
+      "offset": 14050,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 9802,
+      "offset": 14084,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 9840,
+      "offset": 14122,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 9877,
+      "offset": 14159,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 9914,
+      "offset": 14196,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 10039,
+      "offset": 14321,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 10166,
+      "offset": 14448,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "StringLiteral",
-      "offset": 10224,
+      "offset": 14506,
       "length": 7,
       "value": "\"squat\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 10583,
+      "offset": 14865,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 10601,
+      "offset": 14883,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 10618,
+      "offset": 14900,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 11234,
+      "offset": 15516,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27015,
+      "offset": 36996,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27099,
+      "offset": 37080,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27227,
+      "offset": 37208,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27370,
+      "offset": 37351,
       "length": 2,
       "value": "25"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 27607,
+      "offset": 37588,
       "length": 9,
       "value": "[\"squat\"]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 27843,
+      "offset": 38014,
+      "length": 18,
+      "value": "[\"shoulder_press\"]"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
+      "kind": "Array",
+      "offset": 38259,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27873,
+      "offset": 38289,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 27903,
+      "offset": 38319,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 27931,
+      "offset": 38347,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 28021,
+      "offset": 38437,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 28125,
+      "offset": 38541,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 28172,
+      "offset": 38588,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 28213,
+      "offset": 38629,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "Array",
-      "offset": 28461,
+      "offset": 38877,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "StringLiteral",
-      "offset": 28666,
+      "offset": 39082,
       "length": 7,
       "value": "\"squat\""
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 29032,
+      "offset": 39448,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 29050,
+      "offset": 39466,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/SquatDeadliftDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 29067,
+      "offset": 39483,
       "length": 1,
       "value": "0"
     },
@@ -53330,85 +54163,99 @@
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 40485,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 40525,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 39515,
+      "offset": 40594,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 40299,
+      "offset": 41378,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "Array",
-      "offset": 46208,
+      "offset": 47859,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46238,
+      "offset": 47889,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46268,
+      "offset": 47919,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 46296,
+      "offset": 47947,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46346,
+      "offset": 47997,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46387,
+      "offset": 48038,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "Array",
-      "offset": 46443,
+      "offset": 48094,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46641,
+      "offset": 48292,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "IntegerLiteral",
-      "offset": 46722,
+      "offset": 48373,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/ML\/WatchRepDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 47733,
+      "offset": 49384,
       "length": 5,
       "value": "false"
     },
@@ -55273,6 +56120,48 @@
       "offset": 6918,
       "length": 3,
       "value": "105"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6974,
+      "length": 3,
+      "value": "106"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7030,
+      "length": 3,
+      "value": "107"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7086,
+      "length": 3,
+      "value": "108"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7142,
+      "length": 3,
+      "value": "109"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7198,
+      "length": 3,
+      "value": "110"
+    },
+    {
+      "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SDKVersion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7254,
+      "length": 3,
+      "value": "111"
     },
     {
       "filePath": "\/Users\/adamfrancis\/Dev\/SonarFit\/sdk\/SonarFitSDKProject\/Sources\/SonarFitCore\/SonarFitSDK.swift",

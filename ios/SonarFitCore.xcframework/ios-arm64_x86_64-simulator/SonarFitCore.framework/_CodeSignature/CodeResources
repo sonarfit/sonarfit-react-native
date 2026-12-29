@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		R4qfhVgTbLZBl0I/4dpndswJLyI=
+		lTJwgdQ0uEeOYfSuGEXETFUaYx0=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		l/KBVtu94yhVCm13bdlBm58o420=
+		dxwmkq1UpFzxWVyNItmn5Vx7fzQ=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		R4qfhVgTbLZBl0I/4dpndswJLyI=
+		lTJwgdQ0uEeOYfSuGEXETFUaYx0=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5Nx/aNOwH46Q3o6dX/wvU/0s2cc=
+		7RIn9S739OiYqa34E3UUIYLczI0=
 		</data>
 		<key>beep.wav</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z12ucF/vATb8i2o2vcqdAJsrqf9NWuMW1dNpaEuknJI=
+			PKir3mJJHKHHpa6DyjMV82tfPlvGGFur7Xv1TR8YlHo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
@@ -110,14 +110,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oImzgZf5oCWGktYnqP8+RlATE5ZN3q6i7J0EQZ2W/Vo=
+			Edutiuu8/zqDbUouMuO71lnJ1+p/rrG2ptGTe9Q/eyY=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z12ucF/vATb8i2o2vcqdAJsrqf9NWuMW1dNpaEuknJI=
+			PKir3mJJHKHHpa6DyjMV82tfPlvGGFur7Xv1TR8YlHo=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
@@ -152,7 +152,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xF6Q158qW2R+GIUaxfVIJ+pJp4wME4c1dL2zMSiyb54=
+			P8EUP6emhPI5bdgwu0gANBgYreaR+GpyL/rMASM/BKw=
 			</data>
 		</dict>
 		<key>beep.wav</key>

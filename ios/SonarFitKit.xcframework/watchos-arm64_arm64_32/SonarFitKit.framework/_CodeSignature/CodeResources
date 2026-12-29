@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		HIENB7lNUpGQQg5Esi66H1Itb28=
+		smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.swiftmodule</key>
 		<data>
-		R5Y2j8+m/k5a49gVuK5fyXUC8ZE=
+		rKrKPvO6sn0Clp0VBZAJIpHQr0A=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		HIENB7lNUpGQQg5Esi66H1Itb28=
+		smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.swiftmodule</key>
 		<data>
-		PpULf3VdeaZhGeJizDkALVnghdQ=
+		BuwUrGG0t4O//7BqCsPkZSjmUeM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,11 +63,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			HIENB7lNUpGQQg5Esi66H1Itb28=
+			smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 			</data>
 			<key>hash2</key>
 			<data>
-			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
+			3z1cy60NLTXxvbCMkcLdNnD1jz5uA+yc8s7W0seU5ns=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
@@ -118,22 +118,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			R5Y2j8+m/k5a49gVuK5fyXUC8ZE=
+			rKrKPvO6sn0Clp0VBZAJIpHQr0A=
 			</data>
 			<key>hash2</key>
 			<data>
-			x3uq792L065i2ec/ouAQ5Fn3oNevEDuocUvhMHCIiIc=
+			XUOk2SeiNw5bOW66DV0bDEU68kpuMrQ2HDVDrAhykT8=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			HIENB7lNUpGQQg5Esi66H1Itb28=
+			smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 			</data>
 			<key>hash2</key>
 			<data>
-			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
+			3z1cy60NLTXxvbCMkcLdNnD1jz5uA+yc8s7W0seU5ns=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
@@ -184,11 +184,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PpULf3VdeaZhGeJizDkALVnghdQ=
+			BuwUrGG0t4O//7BqCsPkZSjmUeM=
 			</data>
 			<key>hash2</key>
 			<data>
-			74s6eBdQmmXd0sDGEHyRN+cokFTsFKeYS9afSWwx2J8=
+			YkObOihPPjNET5Ltn1nYlqNLQiyoGphMWsDnngzQk2A=
 			</data>
 		</dict>
 	</dict>

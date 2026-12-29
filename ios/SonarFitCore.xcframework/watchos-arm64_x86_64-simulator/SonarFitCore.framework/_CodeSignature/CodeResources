@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		COuwrurzsVlJxbd64J5sOBwUfMw=
+		TgExovQDnYb/nDDcD79Oq5w4QR8=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		SU++5UGsmY1nLtxYRGa48gbshqI=
+		+vpdA97Z2t8+VOamKKnBj8nW8Hg=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		COuwrurzsVlJxbd64J5sOBwUfMw=
+		TgExovQDnYb/nDDcD79Oq5w4QR8=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		xv3CpYcgiQtw/Uo1pLcwRTmoVw4=
+		8/z2wdC5dbWpJBPYERgkCFD3KQE=
 		</data>
 		<key>beep.wav</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DyFx8rxO2M+NgpeW42p7gsCfQPq9mRe2pke5T8Euc4Q=
+			xWp/iIO4FDyEpzbHyXUpQS8YAIgJuDuTaiexTaCW43U=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
@@ -110,14 +110,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0mXrImhMDaIsSGtUi4dQI9+9G3F5M+c/vFqD1beMZzg=
+			eXB1Zp7OvU7hVryyZXcauK+UE6tCXvGu+CqnlmPvwRw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DyFx8rxO2M+NgpeW42p7gsCfQPq9mRe2pke5T8Euc4Q=
+			xWp/iIO4FDyEpzbHyXUpQS8YAIgJuDuTaiexTaCW43U=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
@@ -152,7 +152,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			evs65mkvFhJQaQFopX081geJ9XDrcGNtlKAd29zx8bE=
+			nzVZ6GMIRh3sbP6ovVfdOTOiK11jxMzSvx7dC3t0ULk=
 			</data>
 		</dict>
 		<key>beep.wav</key>

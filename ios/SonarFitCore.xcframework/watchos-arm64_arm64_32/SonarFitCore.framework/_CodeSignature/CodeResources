@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		COuwrurzsVlJxbd64J5sOBwUfMw=
+		TgExovQDnYb/nDDcD79Oq5w4QR8=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos.swiftmodule</key>
 		<data>
-		H2s5oOAHCS9u7RTOubVnEBFSFbg=
+		fhWYy5tZ4tae1I3MEDWF3VtwUOg=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		COuwrurzsVlJxbd64J5sOBwUfMw=
+		TgExovQDnYb/nDDcD79Oq5w4QR8=
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitCore.swiftmodule/arm64_32-apple-watchos.swiftmodule</key>
 		<data>
-		pPUIv3d3vxCsEvli4SGf2IddQmk=
+		zJaTa9K7Y7cMyrvy6ZpTvAD6+tU=
 		</data>
 		<key>beep.wav</key>
 		<data>
@@ -75,11 +75,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			COuwrurzsVlJxbd64J5sOBwUfMw=
+			TgExovQDnYb/nDDcD79Oq5w4QR8=
 			</data>
 			<key>hash2</key>
 			<data>
-			DyFx8rxO2M+NgpeW42p7gsCfQPq9mRe2pke5T8Euc4Q=
+			xWp/iIO4FDyEpzbHyXUpQS8YAIgJuDuTaiexTaCW43U=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/arm64-apple-watchos.package.swiftinterface</key>
@@ -130,22 +130,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			H2s5oOAHCS9u7RTOubVnEBFSFbg=
+			fhWYy5tZ4tae1I3MEDWF3VtwUOg=
 			</data>
 			<key>hash2</key>
 			<data>
-			cxzIJmer8THPjiUfBFttyqBsjsgVrNHQhZzOXmJgTuY=
+			cb/0frXNsMHqZoETQFbQfJiMwDXGkFzcjHROneSiDoU=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			COuwrurzsVlJxbd64J5sOBwUfMw=
+			TgExovQDnYb/nDDcD79Oq5w4QR8=
 			</data>
 			<key>hash2</key>
 			<data>
-			DyFx8rxO2M+NgpeW42p7gsCfQPq9mRe2pke5T8Euc4Q=
+			xWp/iIO4FDyEpzbHyXUpQS8YAIgJuDuTaiexTaCW43U=
 			</data>
 		</dict>
 		<key>Modules/SonarFitCore.swiftmodule/arm64_32-apple-watchos.package.swiftinterface</key>
@@ -196,11 +196,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			pPUIv3d3vxCsEvli4SGf2IddQmk=
+			zJaTa9K7Y7cMyrvy6ZpTvAD6+tU=
 			</data>
 			<key>hash2</key>
 			<data>
-			ulvZbR2MbhytOuov5oVxONfoknTMPvbqYaKNYDVOVlQ=
+			o2ATfJZoWIpG+aDYqg63xURDZRGEpZ81Ev3PHdCrAuk=
 			</data>
 		</dict>
 		<key>beep.wav</key>

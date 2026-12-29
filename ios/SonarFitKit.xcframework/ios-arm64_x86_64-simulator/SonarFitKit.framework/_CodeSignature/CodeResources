@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		PhHu9nGi3xLyMVxKKLhMdKIzsjA=
+		XODO0eENCvvNpTy0ws6nebD5u90=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		1EKJb4OV0bV1Dk886EhRYzCOucE=
+		hybGl0yKGlPVeD/JwsQxJVgZDMQ=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		PhHu9nGi3xLyMVxKKLhMdKIzsjA=
+		XODO0eENCvvNpTy0ws6nebD5u90=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		kpYNrqMQynwr0lUUfL2EOzI61UE=
+		7kV2cW0C+O8X2RDuSv9P22U+h1c=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fu7Zfbd6tonPGX6uakij/eLVrBeYB0YqD3JI8pdxpw4=
+			mx+5D6P0cmdPPg9hwLz4tk7I6dG/+gdnW1wdIC4eKl0=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rub0R7+H8WKwJxlSaKv3+EsQmf75q7a/H8XCvugeuTo=
+			7+y/jlt0AgDipROLootVJ8Vg2W78yFGfChFdRKSOXuw=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fu7Zfbd6tonPGX6uakij/eLVrBeYB0YqD3JI8pdxpw4=
+			mx+5D6P0cmdPPg9hwLz4tk7I6dG/+gdnW1wdIC4eKl0=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
@@ -140,7 +140,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bfjWp2fMai/ed6h7TTR8Xo9CbsnJHvgyG0249JvxzNw=
+			tMgvQbkPl1grwCKJAEHU/PNtVEttPtEUTlUCCgotttY=
 			</data>
 		</dict>
 	</dict>

@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		HIENB7lNUpGQQg5Esi66H1Itb28=
+		smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		+fNNxhvkROw2bmxoTaRDEItu+SY=
+		ydQM279/VTwhhIuI/0WxzH9v9Ak=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		HIENB7lNUpGQQg5Esi66H1Itb28=
+		smBFQvABAJbe+Ky+9FJhPT6+ZlI=
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		FLtVUbOfdaCkEf6dil7kmO4zkaA=
+		D3Gvy1avlxulBU+KvqohoVy37Rw=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
+			3z1cy60NLTXxvbCMkcLdNnD1jz5uA+yc8s7W0seU5ns=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/arm64-apple-watchos-simulator.package.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fqg3nFnsXo4G2T1p7vk69Hc6DZ7KbO3eqy/0cwm8vZw=
+			pBqBq+VdzXfxQcRSOD8ifyYns8oh5bfz8fkQp6wjKPs=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9H0koptWzV07S0a65CzwN9qzCkh1A6Wm7f4YVdlIV64=
+			3z1cy60NLTXxvbCMkcLdNnD1jz5uA+yc8s7W0seU5ns=
 			</data>
 		</dict>
 		<key>Modules/SonarFitKit.swiftmodule/x86_64-apple-watchos-simulator.package.swiftinterface</key>
@@ -140,7 +140,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q4nOiA6L92rWpkvK9Z72emrzi0ovA+VcfLgA1k5HVuQ=
+			PupJ67wFF9WW6RpwO0+aBqWoHkBSnrM1wHHpRyc4wNw=
 			</data>
 		</dict>
 	</dict>
