@@ -1,6 +1,6 @@
-import { NativeModules } from 'react-native';
+import { NativeEventEmitter, NativeModules } from 'react-native';
 
-const { SonarFitSDKModule } = NativeModules;
+const { SonarFitSDKModule, SonarFitHeadlessEvents } = NativeModules;
 
 export type WorkoutType = 'squat' | 'deadlift' | 'benchpress' | 'shoulder_press' | 'bicep_curl' | 'bent_over_row' | 'lateral_raise' | 'front_raise' | 'chest_fly';
 export type DeviceType = 'none' | 'watch' | 'airpods';
@@ -118,6 +118,56 @@ export interface ExerciseData {
   repsAcrossSets: Array<Record<string, unknown>>;
 }
 
+/** Why a headless set ended. */
+export type SetEndReason = 'stopped' | 'rhythm' | 'posture' | 'weights' | string;
+
+/**
+ * What the phone hears from a native Apple Watch app that counts reps headlessly
+ * (its own watch screens, SonarFit as the rep stream). `setIndex` is 1-based within the workout.
+ */
+export type HeadlessEvent =
+  | { type: 'workoutStarted' }
+  | { type: 'setStarted'; exercise: string; targetReps: number; setIndex: number }
+  /** Running count during a set: 1, 2, 3 … */
+  | { type: 'rep'; count: number; setIndex: number }
+  /** A rep's confidence as the set builds */
+  | {
+      type: 'repEvent';
+      setIndex: number;
+      kind: 'rep' | 'updated' | 'withdrawn' | 'restored';
+      /** Seconds after the set started */
+      at: number;
+      confidence: number;
+      /** Reps currently counted and not withdrawn */
+      standing: number;
+    }
+  | {
+      type: 'setEnded';
+      setIndex: number;
+      exercise: string;
+      reps: number;
+      targetReps: number;
+      /** Seconds */
+      duration: number;
+      /** Unix epoch seconds */
+      startedAt: number;
+      endReason: SetEndReason;
+      lastRepAt?: number;
+      repRecords: Array<{ at: number; confidence: number }>;
+    }
+  | { type: 'setCancelled'; setIndex: number }
+  | { type: 'workoutEnded'; setsCounted: number }
+  /** The finished set rep by rep, and every set of its exercise so far. Follows `setEnded`, typically 2-3 s later. */
+  | { type: 'setData'; setIndex: number; exercise: string; setData: SetData; exerciseData: ExerciseData }
+  /** The whole workout's rep data, one entry per exercise. Follows `workoutEnded`. */
+  | { type: 'workoutData'; workoutData: ExerciseData[] };
+
+export interface HeadlessSubscription {
+  remove(): void;
+}
+
+let headlessEmitter: NativeEventEmitter | null = null;
+
 export class SonarFitSDK {
   /**
    * Initialize the SonarFit SDK with your API key
@@ -177,6 +227,35 @@ export class SonarFitSDK {
     } catch (error: any) {
       throw new Error(`SonarFit workout failed: ${error?.message || error}`);
     }
+  }
+
+  /**
+   * Listen to a headless Apple Watch workout from the phone: sets starting and ending, the
+   * running count, and the rep data of each set and of the whole workout.
+   * The watch app is a native watchOS target that calls `SonarFit.startRepDetection`.
+   * Call `initialize` first. Events of a type this version does not know should be ignored.
+   *
+   * @example
+   * ```typescript
+   * const sub = SonarFitSDK.addHeadlessListener((e) => {
+   *   if (e.type === 'rep') setCount(e.count);
+   *   if (e.type === 'setData') sendToCoach(e.setData);
+   * });
+   * // later
+   * sub.remove();
+   * ```
+   */
+  static addHeadlessListener(listener: (event: HeadlessEvent) => void): HeadlessSubscription {
+    if (!SonarFitHeadlessEvents) {
+      throw new Error(
+        'SonarFit headless events are not available. Make sure you have installed the native dependencies.'
+      );
+    }
+    if (!headlessEmitter) {
+      headlessEmitter = new NativeEventEmitter(SonarFitHeadlessEvents);
+    }
+    const sub = headlessEmitter.addListener('SonarFitHeadlessEvent', listener);
+    return { remove: () => sub.remove() };
   }
 
   /**

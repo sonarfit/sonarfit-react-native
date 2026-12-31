@@ -11,6 +11,7 @@ React Native integration for SonarFit SDK - automatic rep counting from motion s
 - Native iOS integration with React Native bridge
 - TypeScript support
 
+
 ## Installation
 
 ```bash
@@ -104,6 +105,28 @@ const startWorkout = async () => {
   }
 };
 ```
+
+## Headless: your own Apple Watch screens
+
+If your Apple Watch app draws its own workout screens and uses SonarFit only to count, the phone can listen to everything the watch does. The watch app is a native watchOS target (React Native does not run on watchOS) that links the [SonarFit Swift package](https://github.com/sonarfit/sonarfit-ios) and calls `SonarFit.startRepDetection`; see "Headless rep detection" in the [iOS integration guide](https://github.com/sonarfit/sonarfit-ios/blob/main/INTEGRATION.md).
+
+```typescript
+await SonarFitSDK.initialize('your-api-key');   // same key as the watch target
+
+const sub = SonarFitSDK.addHeadlessListener((e) => {
+  switch (e.type) {
+    case 'setStarted':  /* e.exercise, e.targetReps, e.setIndex */ break;
+    case 'rep':         /* e.count: the running count */ break;
+    case 'setEnded':    /* e.reps: the confirmed count, e.endReason */ break;
+    case 'setData':     /* e.setData: the set, rep by rep; e.exerciseData */ break;
+    case 'workoutData': /* e.workoutData: one entry per exercise */ break;
+  }
+});
+
+sub.remove();   // stop listening
+```
+
+Events: `workoutStarted`, `setStarted`, `rep`, `repEvent`, `setEnded`, `setCancelled`, `setData`, `workoutEnded`, `workoutData` (type `HeadlessEvent`). `setData` follows `setEnded` by two or three seconds. Ignore event types you do not know: later versions may add more.
 
 ## API Reference
 

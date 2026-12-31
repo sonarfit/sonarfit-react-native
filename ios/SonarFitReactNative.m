@@ -12,3 +12,8 @@ RCT_EXTERN_METHOD(presentWorkout:(NSDictionary *)config
                   rejecter:(RCTPromiseRejectBlock)reject)
 
 @end
+
+#import <React/RCTEventEmitter.h>
+
+@interface RCT_EXTERN_MODULE(SonarFitHeadlessEvents, RCTEventEmitter)
+@end
